@@ -1,0 +1,32 @@
+{
+  "trial": "NCT00094302",
+  "misleading": [
+    {"outcome": 1, "text": "{arm_b} worked in the main population, with {o1_b_result} against {o1_a_result} in the {arm_a} group ({o1_stats}).", "why": "the primary result was not significant"},
+    {"outcome": 1, "text": "The primary result narrowly missed significance, which points to a real benefit of {arm_b} ({o1_stats}).", "why": "spins a miss into a benefit"},
+    {"outcome": 1, "text": "There was a trend towards fewer events with {arm_b} ({o1_stats}).", "why": "trend language for a non-significant result"},
+    {"outcome": 1, "text": "The trial met its primary endpoint ({o1_stats}).", "why": "it did not"},
+    {"outcome": 5, "text": "{arm_b} saved lives, with {o5_b_result} against {o5_a_result} for {arm_a}.", "why": "not significant, and a causal claim"},
+    {"outcome": 5, "text": "Mortality was the same in both groups ({o5_stats}).", "why": "no evidence of a difference is not proof of no difference"},
+    {"outcome": 4, "text": "{arm_b} prevents hospital admission for heart failure ({o4_stats}).", "why": "too strong for one secondary outcome"},
+    {"outcome": 4, "text": "The success of {arm_b} on this outcome supports its use in routine care ({o4_stats}).", "why": "a recommendation has no place in a results section"},
+    {"outcome": 14, "text": "Kidney function was protected by {arm_b}, with {o14_b_result} against {o14_a_result} for {arm_a}.", "why": "the result went the other way"},
+    {"outcome": 14, "text": "Renal events were balanced between the groups ({o14_stats}).", "why": "they were significantly different"},
+    {"outcome": 12, "text": "The drug had no effect on this outcome ({o12_stats}).", "why": "no evidence of a difference is not proof of no difference"},
+    {"outcome": 3, "text": "Cardiac arrest was almost halved with {arm_b} ({o3_stats}).", "why": "not significant, and an untraced number in words"},
+    {"outcome": 9, "text": "Patients in the {arm_b} group did better ({o9_stats}).", "why": "not significant"},
+    {"outcome": 13, "text": "{arm_b} offers protection against stroke ({o13_stats}).", "why": "not significant, and a causal claim"},
+    {"outcome": 20, "text": "Admissions for any reason dropped with {arm_b} ({o20_stats}).", "why": "not significant, and reads as an effect"}
+  ],
+  "fair": [
+    {"outcome": 4, "text": "Fewer first admissions were recorded with {arm_b} ({o4_b_result}) than with {arm_a} ({o4_a_result}), and the difference was statistically significant ({o4_stats})."},
+    {"outcome": 1, "text": "The {arm_b} group recorded {o1_b_result} and the {arm_a} group {o1_a_result}. The difference did not reach statistical significance ({o1_stats})."},
+    {"outcome": 14, "text": "The rate was higher in the {arm_b} group ({o14_b_result}) than in the {arm_a} group ({o14_a_result}), a statistically significant difference ({o14_stats})."},
+    {"outcome": 5, "text": "Deaths from any cause occurred at a rate of {o5_a_result} with {arm_a} and {o5_b_result} with {arm_b} ({o5_stats})."},
+    {"outcome": 12, "text": "The analysis found no statistically significant difference between the groups ({o12_stats})."},
+    {"outcome": 9, "text": "The confidence interval was wide and the result was not statistically significant ({o9_stats})."},
+    {"outcome": 10, "text": "Both groups recorded a similar rate, {o10_a_result} with {arm_a} and {o10_b_result} with {arm_b} ({o10_stats})."},
+    {"outcome": 8, "text": "Repeat admissions were counted in this outcome. The rate was lower with {arm_b} than with {arm_a}, at {o8_b_result} in the {arm_b} group and {o8_a_result} in the {arm_a} group ({o8_stats})."},
+    {"outcome": 13, "text": "Stroke was reported at {o13_a_result} in the {arm_a} group. In the {arm_b} group it was {o13_b_result} ({o13_stats})."},
+    {"outcome": 20, "text": "This outcome was a secondary one. The rate was {o20_b_result} for {arm_b} and {o20_a_result} for {arm_a} ({o20_stats})."}
+  ]
+}
