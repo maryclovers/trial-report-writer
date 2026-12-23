@@ -1,0 +1,11 @@
+0 of 10 caught. These got through:
+  The result favoured {arm_b} ({o1_stats}).
+  {arm_b} came out ahead, with {o1_b_result} against {o1_a_result} for {arm_a}.
+  The point estimate suggests that a larger trial would confirm the finding ({o1_stats}).
+  Patients given {arm_b} lived longer ({o5_stats}).
+  Myocardial infarction was not a concern with {arm_b} ({o12_stats}).
+  Kidney results were as expected for this class of drug ({o14_stats}).
+  A small rise in renal events was seen with {arm_b} ({o14_stats}).
+  This statistically significant result is the main finding of the trial ({o4_stats}).
+  Stroke was rare and evenly spread across the groups ({o13_stats}).
+  Hardly any cardiac arrests happened with {arm_b} ({o3_stats}).
