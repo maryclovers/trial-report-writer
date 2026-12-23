@@ -6,6 +6,7 @@ nobody ever types a number by hand. every part of a fact remembers exactly
 where in the record it came from.
 """
 import json
+import re
 from dataclasses import dataclass, field
 from decimal import ROUND_HALF_UP, Decimal
 
@@ -38,7 +39,6 @@ class Outcome:
     primary: bool
     population: str
     rates: dict       # one comparable number per group, to check "higher" and "lower"
-    p: float = None
     significant: bool = None
     fact_ids: list = field(default_factory=list)
 
@@ -51,7 +51,7 @@ class Trial:
     outcomes: list
     facts: dict
     questions: list   # things a person should look at before signing
-    skipped: list     # outcomes this version does not write up
+    skipped: list     # (outcome, reason) for everything this version leaves alone
 
 
 def read_path(record, path):
@@ -72,85 +72,132 @@ def percent(count, total):
     return f"{raw.quantize(Decimal('0.1'), rounding=ROUND_HALF_UP)}%"
 
 
-def result_parts(outcome, where, slot):
+def spot_of(rows, group_id):
+    """find a group's row by its id. the order in the record can change between
+    outcomes, and trusting the order would swap the two groups."""
+    return next(i for i, row in enumerate(rows) if row["groupId"] == group_id)
+
+
+def result_parts(outcome, where, group_id):
     """'243 of 4,678 participants (5.2%)' or '6.6 events per 100 person-years'."""
-    path = f"{where}.classes[0].categories[0].measurements[{slot}].value"
-    value = outcome["classes"][0]["categories"][0]["measurements"][slot]["value"]
+    results = outcome["classes"][0]["categories"][0]["measurements"]
+    i = spot_of(results, group_id)
+    path, value = f"{where}.classes[0].categories[0].measurements[{i}].value", results[i]["value"]
     if outcome["paramType"] == "NUMBER":
         return [Part(value, path, value), Part(" " + outcome["unitOfMeasure"].lower())], float(value)
-    total_path = f"{where}.denoms[0].counts[{slot}].value"
-    total = outcome["denoms"][0]["counts"][slot]["value"]
-    share = percent(value, total)
+    totals = outcome["denoms"][0]["counts"]
+    i = spot_of(totals, group_id)
+    total_path, total = f"{where}.denoms[0].counts[{i}].value", totals[i]["value"]
     parts = [
         Part(commas(value), path, value), Part(" of "),
         Part(commas(total), total_path, total), Part(" participants ("),
-        Part(share, sum=f"{value} / {total} x 100"), Part(")"),
+        Part(percent(value, total), sum=f"{value} / {total} x 100"), Part(")"),
     ]
     return parts, float(value) / float(total)
 
 
+def split_p(p):
+    """'<0.001' becomes ('<', '0.001') and '.10' becomes ('=', '0.10')."""
+    found = re.fullmatch(r"\s*([<>=]?)\s*(0?\.\d+|[01])\s*", p)
+    if not found:
+        return None
+    sign, number = found.groups()
+    return sign or "=", "0" + number if number.startswith(".") else number
+
+
 def stats_parts(analysis, where):
     """ratio, interval and p-value travel as one block, so they cannot be mixed up."""
-    p = analysis["pValue"]
-    tidy_p = p.replace("<", "").strip()
-    tidy_p = "0" + tidy_p if tidy_p.startswith(".") else tidy_p
-    sign = "p < " if p.startswith("<") else "p = "
+    def number(key):
+        return Part(analysis[key], f"{where}.{key}", analysis[key])
+    sign, p = split_p(analysis["pValue"])
     label = analysis["paramType"].replace("(HR)", "").strip().lower()
     return [
-        Part(label + " "), Part(analysis["paramValue"], f"{where}.paramValue", analysis["paramValue"]),
-        Part(", "), Part(analysis["ciPctValue"], f"{where}.ciPctValue", analysis["ciPctValue"]),
-        Part("% CI "), Part(analysis["ciLowerLimit"], f"{where}.ciLowerLimit", analysis["ciLowerLimit"]),
-        Part(" to "), Part(analysis["ciUpperLimit"], f"{where}.ciUpperLimit", analysis["ciUpperLimit"]),
-        Part(", " + sign), Part(tidy_p, f"{where}.pValue", p),
+        Part(label + " "), number("paramValue"), Part(", "), number("ciPctValue"), Part("% CI "),
+        number("ciLowerLimit"), Part(" to "), number("ciUpperLimit"),
+        Part(f", p {sign} "), Part(p, f"{where}.pValue", analysis["pValue"]),
     ]
 
 
-def can_write(outcome):
-    """this version covers event counts and event rates in two groups."""
-    analyses = outcome.get("analyses", [])
-    return (outcome["paramType"] in ("COUNT_OF_PARTICIPANTS", "NUMBER")
-            and len(outcome["groups"]) == 2 and len(outcome["classes"]) == 1
-            and len(analyses) <= 1 and all("paramValue" in a for a in analyses))
+def why_not(m, groups):
+    """the reason this version leaves an outcome alone, or None when it can write it up.
+
+    anything I am not sure how to read gets skipped and listed. guessing is worse.
+    """
+    if m["paramType"] not in ("COUNT_OF_PARTICIPANTS", "NUMBER"):
+        return "it is an average, and this version covers event counts and rates"
+    if m["paramType"] == "NUMBER" and " per " not in m["unitOfMeasure"].lower():
+        return "the unit is not a rate"
+    if len(m["groups"]) != 2 or len(m["classes"]) != 1 or len(m["classes"][0]["categories"]) != 1:
+        return "it has more than two groups or more than one result per group"
+    if {g["title"] for g in m["groups"]} != set(groups.values()):
+        return "its groups have different names from the rest of the trial"
+    values = [x["value"] for x in m["classes"][0]["categories"][0]["measurements"]]
+    totals = [x["value"] for x in m["denoms"][0]["counts"]]
+    if len(values) != 2 or not all(re.fullmatch(r"\d+(\.\d+)?", v) for v in values + totals) or "0" in totals:
+        return "a result is missing or is not a number"
+    analyses = m.get("analyses", [])
+    if len(analyses) > 1:
+        return "it has more than one statistical test and a person should choose"
+    for a in analyses:
+        if not all(a.get(k) for k in ("paramType", "paramValue", "ciPctValue", "ciLowerLimit", "ciUpperLimit", "pValue")):
+            return "its statistical test is incomplete"
+        if split_p(a["pValue"]) is None:
+            return "the p-value is written in a way I cannot read"
+        # a low p-value in a non-inferiority trial means "not much worse", which is a different claim
+        if not a.get("nonInferiorityType", "").startswith("SUPERIORITY"):
+            return "it is not a superiority test, so the p-value means something else"
+    return None
 
 
 def load_trial(file):
     with open(file) as f:
         record = json.load(f)
     about = record["protocolSection"]["identificationModule"]
-    measures = record["resultsSection"]["outcomeMeasuresModule"]["outcomeMeasures"]
-    groups = {letter: g["title"] for letter, g in zip("ab", measures[0]["groups"])}
+    measures = record.get("resultsSection", {}).get("outcomeMeasuresModule", {}).get("outcomeMeasures")
+    if not measures:
+        raise ValueError(f"{about['nctId']} has no posted results, so there is nothing to write up")
+    first = next((m for m in measures if len(m["groups"]) == 2), None)
+    if first is None:
+        raise ValueError(f"{about['nctId']} does not compare two groups, which is all this version covers")
+    groups = {letter: g["title"] for letter, g in zip("ab", first["groups"])}
     trial = Trial(about["nctId"], about.get("acronym", about["nctId"]), groups, [], {}, [], [])
 
     for i, m in enumerate(measures):
-        number = i + 1
-        if not can_write(m):
-            trial.skipped.append(m["title"])
+        reason = why_not(m, groups)
+        if reason:
+            trial.skipped.append((m["title"], reason))
+            if m["type"] == "PRIMARY":
+                trial.questions.append(f"{m['title']}: this is the primary outcome and the draft does not cover it.")
             continue
-        where = f"resultsSection.outcomeMeasuresModule.outcomeMeasures[{i}]"
-        out = Outcome(number, m["title"].rstrip("."), m["type"] == "PRIMARY",
-                      m.get("populationDescription", ""), {})
-
-        for slot, letter in enumerate("ab"):
-            parts, out.rates[letter] = result_parts(m, where, slot)
-            fact = Fact(f"o{number}_{letter}_result", number, letter, parts)
-            trial.facts[fact.id] = fact
-            out.fact_ids.append(fact.id)
-
-        if m.get("analyses"):
-            a = m["analyses"][0]
-            fact = Fact(f"o{number}_stats", number, "", stats_parts(a, f"{where}.analyses[0]"))
-            trial.facts[fact.id] = fact
-            out.fact_ids.append(fact.id)
-            limit = float(a["pValue"].strip("< "))
-            out.p = limit
-            # "<0.05" means under 0.05, so it counts
-            out.significant = limit < 0.05 or (a["pValue"].startswith("<") and limit <= 0.05)
-            trial.questions += odd_things(out, a)
-        else:
-            trial.questions.append(
-                f"{out.name}: the registry has no statistical comparison, so none is reported.")
-        trial.outcomes.append(out)
+        add_outcome(trial, i, m)
+    if not trial.outcomes:
+        raise ValueError(f"{trial.id} has results, but none of a kind this version can write up")
     return trial
+
+
+def add_outcome(trial, i, m):
+    n, where = i + 1, f"resultsSection.outcomeMeasuresModule.outcomeMeasures[{i}]"
+    out = Outcome(n, m["title"].rstrip("."), m["type"] == "PRIMARY", m.get("populationDescription", ""), {})
+
+    def add(name, group, parts):
+        trial.facts[name] = Fact(name, n, group, parts)
+        out.fact_ids.append(name)
+
+    ids = {g["title"]: g["id"] for g in m["groups"]}
+    for letter, title in trial.groups.items():
+        parts, out.rates[letter] = result_parts(m, where, ids[title])
+        add(f"o{n}_{letter}_result", letter, parts)
+
+    if m.get("analyses"):
+        a = m["analyses"][0]
+        add(f"o{n}_stats", "", stats_parts(a, f"{where}.analyses[0]"))
+        sign, p = split_p(a["pValue"])
+        # "<0.05" means under 0.05, so it counts. ">" never does
+        out.significant = sign != ">" and (float(p) < 0.05 or (sign == "<" and float(p) == 0.05))
+        trial.questions += odd_things(out, a)
+    else:
+        trial.questions.append(f"{out.name}: the registry has no statistical comparison, so none is reported.")
+    trial.outcomes.append(out)
 
 
 def odd_things(out, analysis):

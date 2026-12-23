@@ -1,0 +1,65 @@
+{
+ "planted": 139,
+ "caught": 139,
+ "caught_baseline": 13,
+ "correct": 48,
+ "correct_refused": 0,
+ "kinds": {
+  "one digit off": [
+   16,
+   16,
+   13
+  ],
+  "groups swapped": [
+   16,
+   16,
+   0
+  ],
+  "overclaim": [
+   16,
+   16,
+   0
+  ],
+  "wrong role": [
+   16,
+   16,
+   0
+  ],
+  "wrong direction": [
+   14,
+   14,
+   0
+  ],
+  "borrowed from another outcome": [
+   16,
+   16,
+   0
+  ],
+  "false significance": [
+   13,
+   13,
+   0
+  ],
+  "claims no difference": [
+   13,
+   13,
+   0
+  ],
+  "p-value left out": [
+   16,
+   16,
+   0
+  ],
+  "real result played down": [
+   3,
+   3,
+   0
+  ]
+ },
+ "hard": {
+  "misleading": 15,
+  "caught": 15,
+  "fair": 10,
+  "fair_refused": 5
+ }
+}

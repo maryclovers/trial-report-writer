@@ -49,8 +49,17 @@ def run(trial, writer):
     }
 
 
+def fingerprint(text):
+    return hashlib.sha256(text.encode()).hexdigest()
+
+
+def signature_fits(signed):
+    """has the text changed since it was signed? this shows edits. it does not prove who signed."""
+    return fingerprint(signed["text"]) == signed["fingerprint"]
+
+
 def sign(result, text, reviewer):
-    """a person signs this exact text. change one letter and the fingerprint changes."""
+    """a person signs this exact text. change one letter and the fingerprint no longer fits."""
     if result["status"] != "ready_for_review":
         raise ValueError("this draft still has gaps, so it cannot be signed")
     if not reviewer.strip():
@@ -58,5 +67,6 @@ def sign(result, text, reviewer):
     return {
         "reviewer": reviewer.strip(),
         "signed_at": datetime.now(timezone.utc).isoformat(timespec="seconds"),
-        "fingerprint": hashlib.sha256(text.encode()).hexdigest(),
+        "fingerprint": fingerprint(text),
+        "text": text,
     }

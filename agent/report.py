@@ -32,7 +32,7 @@ def read_back(parts, record):
         if p.path:
             source = read_path(record, p.path)
             printed = p.text.replace(",", "")
-            if source != p.value or Decimal(printed) != Decimal(source.strip("< ")):
+            if source != p.value or Decimal(printed) != Decimal(source.strip("<>= ")):
                 raise ValueError(f"{p.text} does not match {p.path}, which says {source}")
             checked += 1
         elif p.sum:
@@ -57,7 +57,11 @@ def as_text(result, trial):
             lines.append(f"Analysed: {out.population}")
         lines.append(" ".join("".join(p.text for p in s) for s in sentences))
         lines.append("")
-    return "\n".join(lines)
+    # the reviewer signs these too, so nobody can say they were not told
+    lines += ["Questions for the reviewer"] + [f"- {q}" for q in trial.questions or ["None"]]
+    lines += ["", "Not covered by this draft"]
+    lines += [f"- {name} ({why})" for name, why in trial.skipped] or ["- None"]
+    return "\n".join(lines) + "\n"
 
 
 def as_html(result, trial):
@@ -66,6 +70,8 @@ def as_html(result, trial):
     body = []
     for out, sentences in sections(result, trial):
         body.append(f"<h2>{esc(out.name)}</h2><p class=role>{'Primary' if out.primary else 'Secondary'} outcome</p>")
+        if out.population:
+            body.append(f"<p class=role>Analysed: {esc(out.population)}</p>")
         for s in sentences:
             bits = []
             for p in s:
@@ -74,11 +80,13 @@ def as_html(result, trial):
                             if where else esc(p.text))
             body.append(f"<p>{''.join(bits)}</p>")
     questions = "".join(f"<li>{esc(q)}</li>" for q in trial.questions) or "<li>None</li>"
+    skipped = "".join(f"<li>{esc(name)} ({esc(why)})</li>" for name, why in trial.skipped) or "<li>None</li>"
     return f"""<!doctype html><html lang="en-GB"><meta charset="utf-8">
 <meta name="viewport" content="width=device-width"><title>{esc(trial.name)} draft</title>
 <style>body{{font:17px/1.6 system-ui;max-width:44em;margin:2em auto;padding:0 1em 6em}}h2{{font-size:1.1em;margin:2em 0 0}}
 button{{font:inherit;border:0;border-bottom:2px solid;background:none;padding:0;cursor:pointer}}.role{{margin:0;color:#555}}
 #src{{position:fixed;left:0;right:0;bottom:0;background:#111;color:#fff;padding:1em;overflow-wrap:anywhere}}</style>
 <h1>{esc(trial.name)}, efficacy results</h1><p>Draft for review. Tap a number to see its source.</p>
-{''.join(body)}<h2>Questions for the reviewer</h2><ul>{questions}</ul><div id="src">Tap a number</div>
+{''.join(body)}<h2>Questions for the reviewer</h2><ul>{questions}</ul>
+<h2>Not covered by this draft</h2><ul>{skipped}</ul><div id="src">Tap a number</div>
 <script>function show(b){{document.getElementById('src').textContent=b.textContent+'  from  '+b.title}}</script></html>"""

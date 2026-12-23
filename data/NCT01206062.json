@@ -57,6 +57,7 @@
      ],
      "analyses": [
       {
+       "nonInferiorityType": "SUPERIORITY_OR_OTHER_LEGACY",
        "pValue": "<0.001",
        "paramType": "Hazard Ratio (HR)",
        "paramValue": "0.75",
@@ -115,6 +116,7 @@
      ],
      "analyses": [
       {
+       "nonInferiorityType": "SUPERIORITY_OR_OTHER_LEGACY",
        "pValue": "0.003",
        "paramType": "Hazard Ratio (HR)",
        "paramValue": "0.73",
@@ -174,6 +176,7 @@
      ],
      "analyses": [
       {
+       "nonInferiorityType": "SUPERIORITY_OR_OTHER_LEGACY",
        "pValue": "0.58",
        "paramType": "Hazard Ratio (HR)",
        "paramValue": "0.79",
@@ -281,6 +284,7 @@
      ],
      "analyses": [
       {
+       "nonInferiorityType": "SUPERIORITY_OR_OTHER_LEGACY",
        "pValue": ".10",
        "paramType": "Hazard Ratio (HR)",
        "paramValue": "0.83",

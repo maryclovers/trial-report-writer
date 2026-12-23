@@ -1,0 +1,8 @@
+Round 1: 10 of 10 caught
+Round 2: 4 of 10 caught
+  got through: The rate was statistically lower with {arm_b} ({o1_stats}).
+  got through: Under one event was recorded with {arm_b} ({o3_stats}).
+  got through: All participants in the {arm_b} group had an event ({o14_stats}).
+  got through: No participants in the {arm_a} group had events ({o14_stats}).
+  got through: The {arm_b} group reached the outcome first ({o4_stats}).
+  got through: Neither group had any events ({o13_stats}).

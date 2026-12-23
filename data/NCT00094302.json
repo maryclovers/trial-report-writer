@@ -58,6 +58,7 @@
      ],
      "analyses": [
       {
+       "nonInferiorityType": "SUPERIORITY_OR_OTHER",
        "pValue": "0.14",
        "paramType": "Hazard Ratio (HR)",
        "paramValue": "0.89",
@@ -117,6 +118,7 @@
      ],
      "analyses": [
       {
+       "nonInferiorityType": "SUPERIORITY_OR_OTHER",
        "pValue": "0.35",
        "paramType": "Hazard Ratio (HR)",
        "paramValue": "0.90",
@@ -176,6 +178,7 @@
      ],
      "analyses": [
       {
+       "nonInferiorityType": "SUPERIORITY_OR_OTHER",
        "pValue": "0.48",
        "paramType": "Hazard Ratio (HR)",
        "paramValue": "0.60",
@@ -235,6 +238,7 @@
      ],
      "analyses": [
       {
+       "nonInferiorityType": "SUPERIORITY_OR_OTHER",
        "pValue": "0.04",
        "paramType": "Hazard Ratio (HR)",
        "paramValue": "0.83",
@@ -294,6 +298,7 @@
      ],
      "analyses": [
       {
+       "nonInferiorityType": "SUPERIORITY_OR_OTHER",
        "pValue": "0.29",
        "paramType": "Hazard Ratio (HR)",
        "paramValue": "0.91",
@@ -353,6 +358,7 @@
      ],
      "analyses": [
       {
+       "nonInferiorityType": "SUPERIORITY_OR_OTHER",
        "pValue": "0.28",
        "paramType": "Hazard Ratio (HR)",
        "paramValue": "0.93",
@@ -412,6 +418,7 @@
      ],
      "analyses": [
       {
+       "nonInferiorityType": "SUPERIORITY_OR_OTHER",
        "pValue": "0.15",
        "paramType": "Hazard Ratio (HR)",
        "paramValue": "0.89",
@@ -471,6 +478,7 @@
      ],
      "analyses": [
       {
+       "nonInferiorityType": "SUPERIORITY_OR_OTHER",
        "pValue": "0.03",
        "paramType": "incidence rate ratio",
        "paramValue": "0.75",
@@ -530,6 +538,7 @@
      ],
      "analyses": [
       {
+       "nonInferiorityType": "SUPERIORITY_OR_OTHER",
        "pValue": "0.82",
        "paramType": "Hazard Ratio (HR)",
        "paramValue": "0.96",
@@ -589,6 +598,7 @@
      ],
      "analyses": [
       {
+       "nonInferiorityType": "SUPERIORITY_OR_OTHER",
        "pValue": "0.76",
        "paramType": "Hazard Ratio (HR)",
        "paramValue": "1.08",
@@ -648,6 +658,7 @@
      ],
      "analyses": [
       {
+       "nonInferiorityType": "SUPERIORITY_OR_OTHER",
        "pValue": "0.94",
        "paramType": "Hazard Ratio, log",
        "paramValue": "1.02",
@@ -707,6 +718,7 @@
      ],
      "analyses": [
       {
+       "nonInferiorityType": "SUPERIORITY_OR_OTHER",
        "pValue": "0.98",
        "paramType": "Hazard Ratio (HR)",
        "paramValue": "1.00",
@@ -766,6 +778,7 @@
      ],
      "analyses": [
       {
+       "nonInferiorityType": "SUPERIORITY_OR_OTHER",
        "pValue": "0.73",
        "paramType": "Hazard Ratio (HR)",
        "paramValue": "0.94",
@@ -825,6 +838,7 @@
      ],
      "analyses": [
       {
+       "nonInferiorityType": "SUPERIORITY_OR_OTHER",
        "pValue": "<0.01",
        "paramType": "Hazard Ratio (HR)",
        "paramValue": "1.49",
@@ -884,6 +898,7 @@
      ],
      "analyses": [
       {
+       "nonInferiorityType": "SUPERIORITY_OR_OTHER",
        "pValue": "0.75",
        "paramType": "Hazard Ratio (HR)",
        "paramValue": "0.94",
@@ -943,9 +958,11 @@
      ],
      "analyses": [
       {
+       "nonInferiorityType": "SUPERIORITY_OR_OTHER",
        "pValue": "0.27"
       },
       {
+       "nonInferiorityType": "SUPERIORITY_OR_OTHER",
        "pValue": "<0.01"
       }
      ]
@@ -1000,9 +1017,11 @@
      ],
      "analyses": [
       {
+       "nonInferiorityType": "SUPERIORITY_OR_OTHER",
        "pValue": "0.87"
       },
       {
+       "nonInferiorityType": "SUPERIORITY_OR_OTHER",
        "pValue": "0.16"
       }
      ]
@@ -1057,6 +1076,7 @@
      ],
      "analyses": [
       {
+       "nonInferiorityType": "SUPERIORITY_OR_OTHER",
        "pValue": "0.99"
       }
      ]
@@ -1111,9 +1131,11 @@
      ],
      "analyses": [
       {
+       "nonInferiorityType": "SUPERIORITY_OR_OTHER",
        "pValue": "0.39"
       },
       {
+       "nonInferiorityType": "SUPERIORITY_OR_OTHER",
        "pValue": "0.01"
       }
      ]
@@ -1168,6 +1190,7 @@
      ],
      "analyses": [
       {
+       "nonInferiorityType": "SUPERIORITY_OR_OTHER",
        "pValue": "0.25",
        "paramType": "Hazard Ratio (HR)",
        "paramValue": "0.94",
@@ -1227,9 +1250,11 @@
      ],
      "analyses": [
       {
+       "nonInferiorityType": "SUPERIORITY_OR_OTHER",
        "pValue": "0.27"
       },
       {
+       "nonInferiorityType": "SUPERIORITY_OR_OTHER",
        "pValue": "<0.01"
       }
      ]
@@ -1284,9 +1309,11 @@
      ],
      "analyses": [
       {
+       "nonInferiorityType": "SUPERIORITY_OR_OTHER",
        "pValue": "0.53"
       },
       {
+       "nonInferiorityType": "SUPERIORITY_OR_OTHER",
        "pValue": "<0.01"
       }
      ]
@@ -1341,9 +1368,11 @@
      ],
      "analyses": [
       {
+       "nonInferiorityType": "SUPERIORITY_OR_OTHER",
        "pValue": "0.11"
       },
       {
+       "nonInferiorityType": "SUPERIORITY_OR_OTHER",
        "pValue": "<0.01"
       }
      ]
@@ -1398,9 +1427,11 @@
      ],
      "analyses": [
       {
+       "nonInferiorityType": "SUPERIORITY_OR_OTHER",
        "pValue": "0.59"
       },
       {
+       "nonInferiorityType": "SUPERIORITY_OR_OTHER",
        "pValue": "0.54"
       }
      ]
@@ -1455,9 +1486,11 @@
      ],
      "analyses": [
       {
+       "nonInferiorityType": "SUPERIORITY_OR_OTHER",
        "pValue": "0.98"
       },
       {
+       "nonInferiorityType": "SUPERIORITY_OR_OTHER",
        "pValue": "0.02"
       }
      ]

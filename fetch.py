@@ -8,7 +8,7 @@ from urllib.request import urlopen
 FIELDS = ["NCTId", "Acronym", "OutcomeMeasureType", "OutcomeMeasureTitle", "OutcomeMeasurePopulationDescription",
           "OutcomeMeasureParamType", "OutcomeMeasureUnitOfMeasure", "OutcomeGroupId", "OutcomeGroupTitle",
           "OutcomeDenomCountGroupId", "OutcomeDenomCountValue", "OutcomeMeasurementGroupId",
-          "OutcomeMeasurementValue", "OutcomeAnalysisPValue", "OutcomeAnalysisParamType",
+          "OutcomeMeasurementValue", "OutcomeAnalysisNonInferiorityType", "OutcomeAnalysisPValue", "OutcomeAnalysisParamType",
           "OutcomeAnalysisParamValue", "OutcomeAnalysisCIPctValue", "OutcomeAnalysisCILowerLimit",
           "OutcomeAnalysisCIUpperLimit"]
 
