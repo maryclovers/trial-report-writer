@@ -1,5 +1,8 @@
 """python eval/run_eval.py dev     while building, on SPRINT
-python eval/run_eval.py final   once, on TOPCAT"""
+python eval/run_eval.py final   on TOPCAT
+
+results_v1.json is the first run, scored once. results_v2.json came after the
+approved word list was added, so TOPCAT was no longer unseen by then."""
 import json
 import re
 import sys
@@ -86,4 +89,4 @@ if __name__ == "__main__":
     result = show(trial, score(trial))
     if final:
         result["hard"] = hard_set(trial)
-        (ROOT / "eval/results.json").write_text(json.dumps(result, indent=1))
+        (ROOT / "eval/results_v2.json").write_text(json.dumps(result, indent=1))

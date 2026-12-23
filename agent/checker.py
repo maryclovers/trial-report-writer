@@ -26,6 +26,25 @@ UP = r"\b(higher|more|greater|increas\w+|rose|raised)\b"
 EFFECT = r"\b(lowered|reduc\w+|decreas\w+|dropp?\w*|fell|cut|increas\w+|rose|raised|improv\w+)\b"
 
 
+# version 2. banning bad words caught none of the ten new tricks in eval/probe.py,
+# because you cannot list every way to spin a result. so I turned it around. the
+# writer may only use these words, plus the words in the outcome's own name.
+APPROVED = set("""a an the this that these those it its there each any all both one
+and or but than while when which with without in at of for from by to on under against between per
+is was were are be been had has have did do does not no nor neither
+analysis analyses analysed compared comparison comparisons confidence interval difference differences
+differ differed event events figure figures found group groups level number observed occurred outcome
+outcomes participants population primary secondary rate rates reach reached record recorded report
+reported result results statistical statistically significance significant nonsignificant tested test
+trial value values gave showed shown time first
+higher lower fewer more less greater similar respectively""".split())
+
+
+def unapproved(words, out):
+    allowed = APPROVED | set(re.findall(r"[a-z]+", out.name.lower()))
+    return sorted({w for w in re.findall(r"[a-z]+", words.lower()) if w not in allowed})
+
+
 def group_for(text, start, end):
     """which group does the number at this spot belong to?
 
@@ -122,6 +141,10 @@ def check_sentence(number, text, trial):
     wrong_way = direction_problem(text, out)
     if wrong_way:
         problems.append(wrong_way)
+
+    strange = unapproved(words, out)
+    if strange:
+        problems.append("uses words that are not on the approved list: " + ", ".join(strange))
 
     if re.search(r"\bprimary\b", words, re.I) and not out.primary:
         problems.append("calls a secondary outcome primary")
