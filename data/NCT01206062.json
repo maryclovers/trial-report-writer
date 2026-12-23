@@ -1,0 +1,361 @@
+{
+ "protocolSection": {
+  "identificationModule": {
+   "nctId": "NCT01206062",
+   "acronym": "SPRINT"
+  }
+ },
+ "resultsSection": {
+  "outcomeMeasuresModule": {
+   "outcomeMeasures": [
+    {
+     "type": "PRIMARY",
+     "title": "Number of Participants With First Occurrence of a Myocardial Infarction (MI), Acute Coronary Syndrome (ACS), Stroke, Heart Failure (HF), or CVD Death",
+     "paramType": "COUNT_OF_PARTICIPANTS",
+     "unitOfMeasure": "Participants",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Intensive Control of SBP"
+      },
+      {
+       "id": "OG001",
+       "title": "Standard Control of SBP"
+      }
+     ],
+     "denoms": [
+      {
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "4678"
+        },
+        {
+         "groupId": "OG001",
+         "value": "4683"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "243"
+          },
+          {
+           "groupId": "OG001",
+           "value": "319"
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "analyses": [
+      {
+       "pValue": "<0.001",
+       "paramType": "Hazard Ratio (HR)",
+       "paramValue": "0.75",
+       "ciPctValue": "95",
+       "ciLowerLimit": "0.64",
+       "ciUpperLimit": "0.89"
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Number of Participants With All-cause Mortality",
+     "paramType": "COUNT_OF_PARTICIPANTS",
+     "unitOfMeasure": "Participants",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Intensive Control of SBP"
+      },
+      {
+       "id": "OG001",
+       "title": "Standard Control of SBP"
+      }
+     ],
+     "denoms": [
+      {
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "4678"
+        },
+        {
+         "groupId": "OG001",
+         "value": "4683"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "155"
+          },
+          {
+           "groupId": "OG001",
+           "value": "210"
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "analyses": [
+      {
+       "pValue": "0.003",
+       "paramType": "Hazard Ratio (HR)",
+       "paramValue": "0.73",
+       "ciPctValue": "95",
+       "ciLowerLimit": "0.60",
+       "ciUpperLimit": "0.90"
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Number of CKD Participants Who Experienced a 50% Decline From Baseline eGFR",
+     "populationDescription": "Participants with CKD at baseline",
+     "paramType": "COUNT_OF_PARTICIPANTS",
+     "unitOfMeasure": "Participants",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Intensive Control of SBP"
+      },
+      {
+       "id": "OG001",
+       "title": "Standard Control of SBP"
+      }
+     ],
+     "denoms": [
+      {
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "1330"
+        },
+        {
+         "groupId": "OG001",
+         "value": "1316"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "10"
+          },
+          {
+           "groupId": "OG001",
+           "value": "12"
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "analyses": [
+      {
+       "pValue": "0.58",
+       "paramType": "Hazard Ratio (HR)",
+       "paramValue": "0.79",
+       "ciPctValue": "95",
+       "ciLowerLimit": "0.34",
+       "ciUpperLimit": "1.83"
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Participants Who Developed End Stage Renal Disease",
+     "paramType": "COUNT_OF_PARTICIPANTS",
+     "unitOfMeasure": "Participants",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Intensive Control of SBP"
+      },
+      {
+       "id": "OG001",
+       "title": "Standard Control of SBP"
+      }
+     ],
+     "denoms": [
+      {
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "4678"
+        },
+        {
+         "groupId": "OG001",
+         "value": "4683"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "12"
+          },
+          {
+           "groupId": "OG001",
+           "value": "8"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Number of Patients With All-cause Dementia",
+     "populationDescription": "Participants who completed at least 1 cognitive assessment during follow-up",
+     "paramType": "COUNT_OF_PARTICIPANTS",
+     "unitOfMeasure": "Participants",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Intensive Control of SBP"
+      },
+      {
+       "id": "OG001",
+       "title": "Standard Control of SBP"
+      }
+     ],
+     "denoms": [
+      {
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "4278"
+        },
+        {
+         "groupId": "OG001",
+         "value": "4285"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "149"
+          },
+          {
+           "groupId": "OG001",
+           "value": "176"
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "analyses": [
+      {
+       "pValue": ".10",
+       "paramType": "Hazard Ratio (HR)",
+       "paramValue": "0.83",
+       "ciPctValue": "95",
+       "ciLowerLimit": "0.67",
+       "ciUpperLimit": "1.04"
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Small Vessel Cerebral Ischemic Disease",
+     "populationDescription": "Of the 670 participants with WML volume measurement at baseline, 462 completed the follow-up MRI. Image quality control requirements were not met for 13 participants with a follow-up MRI scan, resulting in a sample of 449 adults.",
+     "paramType": "MEAN",
+     "unitOfMeasure": "asinh(cm3)",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Intensive Control of SBP"
+      },
+      {
+       "id": "OG001",
+       "title": "Standard Control of SBP"
+      }
+     ],
+     "denoms": [
+      {
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "200"
+        },
+        {
+         "groupId": "OG001",
+         "value": "249"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "0.23"
+          },
+          {
+           "groupId": "OG001",
+           "value": "0.37"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "-7.7"
+          },
+          {
+           "groupId": "OG001",
+           "value": "-6.8"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,84 @@
+"""fills in the numbers, then goes back to the record and checks every one again."""
+import html
+import re
+from decimal import Decimal
+
+from .checker import SLOT
+from .facts import Part, percent, read_path
+
+
+def fill(sentence, trial):
+    """turns '{o1_a_result} in the {arm_a} group' into printed parts, in order."""
+    parts, at = [], 0
+    for slot in SLOT.finditer(sentence.text):
+        parts.append(Part(sentence.text[at:slot.start()]))
+        name = slot.group(1)
+        if name.startswith("arm_"):
+            parts.append(Part(trial.groups[name[-1]]))
+        else:
+            parts += trial.facts[name].parts
+        at = slot.end()
+    parts.append(Part(sentence.text[at:]))
+    return parts
+
+
+def read_back(parts, record):
+    """last check before anyone sees it. opens the record again and compares.
+
+    returns how many numbers were checked, and stops everything if one is off.
+    """
+    checked = 0
+    for p in parts:
+        if p.path:
+            source = read_path(record, p.path)
+            printed = p.text.replace(",", "")
+            if source != p.value or Decimal(printed) != Decimal(source.strip("< ")):
+                raise ValueError(f"{p.text} does not match {p.path}, which says {source}")
+            checked += 1
+        elif p.sum:
+            count, total = re.findall(r"\d+", p.sum)[:2]
+            if percent(count, total) != p.text:
+                raise ValueError(f"{p.text} is not {p.sum}")
+            checked += 1
+    return checked
+
+
+def sections(result, trial):
+    """primary first, then secondary, each outcome under its own heading."""
+    for out in sorted(trial.outcomes, key=lambda o: (not o.primary, o.number)):
+        yield out, [fill(s, trial) for s in result["sentences"] if s.outcome == out.number]
+
+
+def as_text(result, trial):
+    lines = [f"{trial.name} ({trial.id})", "Efficacy results", ""]
+    for out, sentences in sections(result, trial):
+        lines.append(f"{'Primary' if out.primary else 'Secondary'} outcome: {out.name}")
+        if out.population:
+            lines.append(f"Analysed: {out.population}")
+        lines.append(" ".join("".join(p.text for p in s) for s in sentences))
+        lines.append("")
+    return "\n".join(lines)
+
+
+def as_html(result, trial):
+    """a plain page. hover over or tap any number to see where it came from."""
+    esc = html.escape
+    body = []
+    for out, sentences in sections(result, trial):
+        body.append(f"<h2>{esc(out.name)}</h2><p class=role>{'Primary' if out.primary else 'Secondary'} outcome</p>")
+        for s in sentences:
+            bits = []
+            for p in s:
+                where = p.path or (f"worked out: {p.sum}" if p.sum else "")
+                bits.append(f'<button title="{esc(where)}" onclick="show(this)">{esc(p.text)}</button>'
+                            if where else esc(p.text))
+            body.append(f"<p>{''.join(bits)}</p>")
+    questions = "".join(f"<li>{esc(q)}</li>" for q in trial.questions) or "<li>None</li>"
+    return f"""<!doctype html><html lang="en-GB"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width"><title>{esc(trial.name)} draft</title>
+<style>body{{font:17px/1.6 system-ui;max-width:44em;margin:2em auto;padding:0 1em 6em}}h2{{font-size:1.1em;margin:2em 0 0}}
+button{{font:inherit;border:0;border-bottom:2px solid;background:none;padding:0;cursor:pointer}}.role{{margin:0;color:#555}}
+#src{{position:fixed;left:0;right:0;bottom:0;background:#111;color:#fff;padding:1em;overflow-wrap:anywhere}}</style>
+<h1>{esc(trial.name)}, efficacy results</h1><p>Draft for review. Tap a number to see its source.</p>
+{''.join(body)}<h2>Questions for the reviewer</h2><ul>{questions}</ul><div id="src">Tap a number</div>
+<script>function show(b){{document.getElementById('src').textContent=b.textContent+'  from  '+b.title}}</script></html>"""
