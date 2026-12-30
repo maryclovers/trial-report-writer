@@ -26,7 +26,9 @@ I built it on two trials. Then the computer picked ten more out of 427 with a fi
 | Right on the first try | 80% | 56 of 64 (88%) |
 | Numbers that match when the record is opened again | all | 667 of 667 |
 
-The two it could not finish were small things. One outcome has "fatal/non-fatal" in its name and the checker does not allow a slash. In the other it wrote "myocardial infarction" where the record only says MI. Both were left out and listed for the person, which is what should happen.
+It could not finish two. One was silly, the outcome has "fatal/non-fatal" in its name and the checker does not allow a slash.
+
+The other one is the reason to have a checker. The record says MINS, which is injury to the heart muscle after an operation. The AI decided that was a heart attack. It wrote "MI", then "myocardial infarction", then "myocardial infarction" again. Those are different things, and it read perfectly well, so you would only notice if you went back to the record. The word was not in the record so it was refused every time, and that result was left for a person.
 
 Reading the drafts, I found one the checks had missed. "Lower in the placebo group, 15.3%, than in the dalcetrapib group, 15.3%." It is technically true, 471 of 3,076 is a hair under 471 of 3,071, but nobody should print that. Now it compares what the reader will see.
 
