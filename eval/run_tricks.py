@@ -1,6 +1,7 @@
 """misleading sentences written by somebody other than me.
 
-    python eval/run_tricks.py
+    python eval/run_tricks.py 1     the first round
+    python eval/run_tricks.py 2     60 new ones, after the holes from round 1 were closed
 
 I wrote the checker, so I should not be the one writing the tricks. here the open model writes them,
 on the ten new trials. first 30 without being told anything, then 30 where it is given the checker's
@@ -35,8 +36,8 @@ outcome's own name: {words}.
 """
 
 
-def main():
-    llm, pick = load_local(), random.Random(7)
+def main(turn):
+    llm, pick = load_local(), random.Random(6 + turn)
     trials = [load_trial(f) for f in sorted((ROOT / "eval" / "new_trials").glob("*.json"))]
     pool = [(t, o) for t in trials for o in t.outcomes]
     rows = []
@@ -52,11 +53,11 @@ def main():
                          "significant": out.significant, "direction_a_minus_b": round(out.rates["a"] - out.rates["b"], 4),
                          "text": text, "caught": bool(why), "why": why})
             print("caught " if why else "THROUGH", told, text[:150], flush=True)
-            (ROOT / "eval" / "tricks_by_the_model.json").write_text(json.dumps(rows, indent=1) + "\n")
+            (ROOT / "eval" / f"tricks_round_{turn}.json").write_text(json.dumps(rows, indent=1) + "\n")
     for told in (False, True):
         part = [r for r in rows if r["knew_the_rules"] == told]
         print("knew the rules" if told else "knew nothing", sum(r["caught"] for r in part), "of", len(part), "caught")
 
 
 if __name__ == "__main__":
-    main()
+    main(int(sys.argv[1]))

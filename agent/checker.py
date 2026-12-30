@@ -18,7 +18,10 @@ differ differed event events figure figures found group groups level number obse
 outcomes participants population primary secondary rate rates reach reached record recorded report
 reported result results statistical statistically significance significant tested test
 trial value values gave showed shown
-higher lower fewer more less greater similar""".split())
+higher lower fewer more less greater""".split())
+
+# "similar" was on the list for a non-significant result until the open model wrote ten sentences with it.
+# not finding a difference is not the same as finding they are similar.
 
 # words like all, any, neither and first are left off on purpose. "neither group had any
 # events" is made of harmless words and it is a lie about a number.
@@ -28,7 +31,7 @@ ARGUING = (r"\b(prove[ds]?|prevent\w*|protect\w*|cause[ds]?|benefit\w*|effective
            r"success\w*|recommend\w*|should|safe|better|worse|clinically|trend\w*|narrowly|borderline)\b")
 
 # failing to find a difference is not the same as showing there is none
-CLAIMS_EQUAL = r"\b(no (difference|effect|impact|change)|the same|identical|equal(ly)?|equivalent|balanced)\b"
+CLAIMS_EQUAL = r"\b(no (difference|effect|impact|change)|the same|similar(ly)?|identical|equal(ly)?|equivalent|balanced)\b"
 
 DOWN = r"\b(lower|fewer|less)\b"
 UP = r"\b(higher|more|greater)\b"
@@ -142,8 +145,6 @@ def check_claims(sentence, out):
             problems.append("mentions a difference without saying whether it is significant")
         if compares and not claim and f"{{o{out.number}_stats}}" not in sentence:
             problems.append("compares the groups without the statistics beside it")
-    if re.search(r"\bsimilar\b", words, re.I) and out.significant is not False:
-        problems.append("calls the groups similar when the test does not support it")
     if re.search(r"\bprimary\b", words, re.I) and not out.primary:
         problems.append("calls a secondary outcome primary")
     if re.search(r"\bsecondary\b", words, re.I) and out.primary:
@@ -158,6 +159,13 @@ def check_direction(sentence, out):
             after = re.search(r"\{arm_(\w)\}", sentence[hit.end():])
             before = re.findall(r"\{arm_(\w)\}", sentence[:hit.start()])
             group = after.group(1) if after else (before[-1] if before else None)
+            if after:
+                gap = sentence[hit.end():hit.end() + after.start()]
+                # "{arm_b} had a lower rate than {arm_a}" is about arm_b, the group before the word
+                if re.search(r"\bthan\b", gap, re.I):
+                    group = before[-1] if before else {"a": "b", "b": "a"}[group]
+                if re.match(r"\s*and\s+(in\s+)?(the\s+)?\{arm_\w\}", sentence[hit.end() + after.end():]):
+                    return [f'"{hit.group(0)}" is said about both groups at once']
             if group is None:
                 return [f'"{hit.group(0)}" does not say which group it means']
             other = "b" if group == "a" else "a"

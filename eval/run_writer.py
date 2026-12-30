@@ -13,7 +13,7 @@ sys.path.insert(0, str(ROOT))
 
 from agent.facts import load_trial  # noqa: E402
 from agent.loop import run  # noqa: E402
-from agent.report import as_text, read_back, sections  # noqa: E402
+from agent.report import as_html, as_text, read_back, sections  # noqa: E402
 from agent.writer import LocalWriter  # noqa: E402
 
 PRACTICE = ["NCT01206062", "NCT00094302"]
@@ -36,6 +36,9 @@ def main(which):
                      "tries": len(result["history"]), "numbers_checked": numbers, "calls": writer.calls - before,
                      "seconds": round(time.time() - start),
                      "refused": [r for h in result["history"] for r in h["refused"]], "report": as_text(result, trial)})
+        if which == "practice":
+            (ROOT / "examples").mkdir(exist_ok=True)
+            (ROOT / "examples" / f"{trial.id}.html").write_text(as_html(result, trial))
         r = rows[-1]
         print(r["trial"], r["name"], f'{r["written"]} of {r["outcomes"]} written, {r["first_try"]} first try,',
               f'{r["seconds"]}s', flush=True)

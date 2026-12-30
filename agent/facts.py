@@ -93,7 +93,8 @@ def result_parts(outcome, where, group_id):
         Part(commas(total), total_path, total), Part(" participants ("),
         Part(percent(value, total), sum=f"{value} / {total} x 100"), Part(")"),
     ]
-    return parts, float(value) / float(total)
+    # compare what the reader will see. 471 of 3,076 is a hair lower than 471 of 3,071, and both print as 15.3%
+    return parts, float(percent(value, total).rstrip("%"))
 
 
 def split_p(p):

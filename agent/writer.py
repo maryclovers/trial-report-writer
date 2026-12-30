@@ -157,7 +157,7 @@ def load_local():
                  n_ctx=3072, n_threads=os.cpu_count(), seed=1, verbose=False)
 
 
-def get_writer(which=""):
-    if which == "local":
-        return LocalWriter()
-    return GeminiWriter() if os.getenv("GEMINI_API_KEY") else TemplateWriter()
+def get_writer():
+    """WRITER=local runs the open model here, WRITER=gemini needs a key. without either you get the template."""
+    which = os.getenv("WRITER", "template")
+    return {"local": LocalWriter, "gemini": GeminiWriter}.get(which, TemplateWriter)()

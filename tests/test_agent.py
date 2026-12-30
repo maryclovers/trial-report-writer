@@ -8,7 +8,7 @@ from agent.checker import check_sentence
 from agent.facts import load_trial, percent, split_p
 from agent.loop import MAX_TRIES, run, sign, signature_fits
 from agent.report import as_html, as_text, read_back, sections
-from agent.writer import Draft, GeminiWriter, Sentence, TemplateWriter
+from agent.writer import Draft, GeminiWriter, LocalWriter, Sentence, TemplateWriter
 from eval.run_eval import score
 
 SPRINT, TOPCAT = "data/NCT01206062.json", "data/NCT00094302.json"
@@ -248,3 +248,50 @@ def test_no_answer_from_the_model_counts_as_an_empty_draft(trial):
     reply = SimpleNamespace(parsed=None)
     writer.client = SimpleNamespace(models=SimpleNamespace(generate_content=lambda **k: reply))
     assert run(trial, writer)["status"] == "needs_work"
+
+
+def test_two_results_that_print_the_same_are_never_called_lower():
+    """the AI wrote "lower, 15.3%, than 15.3%" on a real trial, and every rule let it through."""
+    trial = load_trial("eval/new_trials/NCT02525939.json")
+    out = next(o for o in trial.outcomes if o.rates["a"] == o.rates["b"])
+    n = out.number
+    text = (f"The rate was lower in the {{arm_a}} group, {{o{n}_a_result}}, than in the {{arm_b}} group, "
+            f"{{o{n}_b_result}} ({{o{n}_stats}}). The difference was not statistically significant.")
+    assert any("points the wrong way" in p for p in check_sentence(n, text, trial))
+
+
+class PretendLlama:
+    """writes what it is told to, one answer after another."""
+
+    def __init__(self, answers):
+        self.answers, self.prompts = list(answers), []
+
+    def create_chat_completion(self, messages, **settings):
+        self.prompts.append(messages[-1]["content"])
+        return {"choices": [{"message": {"content": self.answers.pop(0)}}]}
+
+
+def test_the_model_never_sees_a_number_and_only_rewrites_what_was_refused(trial):
+    good = [s.text for s in TemplateWriter().write(trial, []).sentences]
+    llm = PretendLlama(["The drug saved lives."] + good[1:] + good[:1])
+    result = run(trial, LocalWriter(llm))
+    assert result["status"] == "ready_for_review"
+    assert len(llm.prompts) == len(good) + 1   # everything once, then only the bad one again
+    assert "argues or recommends" in llm.prompts[-1] or "not on the approved list" in llm.prompts[-1]
+    figures = [p.value for f in trial.facts.values() for p in f.parts if getattr(p, "value", "")]
+    assert not any(v in prompt.split("Notes")[0].split("Facts")[1] for v in figures if len(v) > 2 for prompt in llm.prompts)
+
+
+@pytest.mark.parametrize("text, why", [
+    ("The rate was similar in both groups ({o3_stats}).", "claims there is no difference"),
+    ("{arm_b} had a lower rate than {arm_a} ({o1_stats}), and the difference was statistically significant.",
+     "points the wrong way"),
+    ("The rate was lower in {arm_a} and {arm_b} ({o1_stats}).", "about both groups at once"),
+])
+def test_what_the_open_model_got_past_me(trial, text, why):
+    number = 3 if "o3" in text else 1
+    assert any(why in p for p in check_sentence(number, text, trial))
+
+
+def test_the_same_sentence_the_right_way_round_is_fine(trial):
+    assert not check_sentence(1, "{arm_a} had a lower rate than {arm_b} ({o1_stats}).", trial)
