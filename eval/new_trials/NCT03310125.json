@@ -1,0 +1,815 @@
+{
+ "protocolSection": {
+  "identificationModule": {
+   "nctId": "NCT03310125",
+   "acronym": "COP-AF"
+  }
+ },
+ "resultsSection": {
+  "outcomeMeasuresModule": {
+   "outcomeMeasures": [
+    {
+     "type": "PRIMARY",
+     "title": "Number of Participants With Clinically Important Perioperative Atrial Fibrillation",
+     "paramType": "COUNT_OF_PARTICIPANTS",
+     "unitOfMeasure": "Participants",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Active Colchicine"
+      },
+      {
+       "id": "OG001",
+       "title": "Active Placebo"
+      }
+     ],
+     "denoms": [
+      {
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "1608"
+        },
+        {
+         "groupId": "OG001",
+         "value": "1601"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "103"
+          },
+          {
+           "groupId": "OG001",
+           "value": "120"
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "analyses": [
+      {
+       "nonInferiorityType": "SUPERIORITY",
+       "pValue": "0.22",
+       "paramType": "Hazard Ratio (HR)",
+       "paramValue": "0.85",
+       "ciPctValue": "95",
+       "ciLowerLimit": "0.65",
+       "ciUpperLimit": "1.1"
+      }
+     ]
+    },
+    {
+     "type": "PRIMARY",
+     "title": "Number of Participants With Myocardial Injury After Non-cardiac Surgery (MINS)",
+     "paramType": "COUNT_OF_PARTICIPANTS",
+     "unitOfMeasure": "Participants",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Active Colchicine"
+      },
+      {
+       "id": "OG001",
+       "title": "Active Placebo"
+      }
+     ],
+     "denoms": [
+      {
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "1608"
+        },
+        {
+         "groupId": "OG001",
+         "value": "1601"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "295"
+          },
+          {
+           "groupId": "OG001",
+           "value": "325"
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "analyses": [
+      {
+       "nonInferiorityType": "SUPERIORITY",
+       "pValue": "0.16",
+       "paramType": "Hazard Ratio (HR)",
+       "paramValue": "0.89",
+       "ciPctValue": "95",
+       "ciLowerLimit": "0.76",
+       "ciUpperLimit": "1.05"
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Number of Participants With Composite of All-cause Death, Non-fatal MINS, and Non-fatal Stroke",
+     "paramType": "COUNT_OF_PARTICIPANTS",
+     "unitOfMeasure": "Participants",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Active Colchicine"
+      },
+      {
+       "id": "OG001",
+       "title": "Active Placebo"
+      }
+     ],
+     "denoms": [
+      {
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "1608"
+        },
+        {
+         "groupId": "OG001",
+         "value": "1601"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "300"
+          },
+          {
+           "groupId": "OG001",
+           "value": "335"
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "analyses": [
+      {
+       "nonInferiorityType": "SUPERIORITY",
+       "pValue": "0.11",
+       "paramType": "Hazard Ratio (HR)",
+       "paramValue": "0.88",
+       "ciPctValue": "95",
+       "ciLowerLimit": "0.75",
+       "ciUpperLimit": "1.03"
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Number of Participants With Composite of All-cause Death, Non-fatal Myocardial Infarction, and Non-fatal Stroke",
+     "paramType": "COUNT_OF_PARTICIPANTS",
+     "unitOfMeasure": "Participants",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Active Colchicine"
+      },
+      {
+       "id": "OG001",
+       "title": "Active Placebo"
+      }
+     ],
+     "denoms": [
+      {
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "1608"
+        },
+        {
+         "groupId": "OG001",
+         "value": "1601"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "21"
+          },
+          {
+           "groupId": "OG001",
+           "value": "31"
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "analyses": [
+      {
+       "nonInferiorityType": "SUPERIORITY",
+       "pValue": "0.16",
+       "paramType": "Hazard Ratio (HR)",
+       "paramValue": "0.67",
+       "ciPctValue": "95",
+       "ciLowerLimit": "0.39",
+       "ciUpperLimit": "1.17"
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Number of Participants With MINS Not Fulfilling the Fourth Universal Definition of Myocardial Infarction",
+     "paramType": "COUNT_OF_PARTICIPANTS",
+     "unitOfMeasure": "Participants",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Active Colchicine"
+      },
+      {
+       "id": "OG001",
+       "title": "Active Placebo"
+      }
+     ],
+     "denoms": [
+      {
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "1608"
+        },
+        {
+         "groupId": "OG001",
+         "value": "1601"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "285"
+          },
+          {
+           "groupId": "OG001",
+           "value": "311"
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "analyses": [
+      {
+       "nonInferiorityType": "SUPERIORITY",
+       "pValue": "0.22",
+       "paramType": "Hazard Ratio (HR)",
+       "paramValue": "0.9",
+       "ciPctValue": "95",
+       "ciLowerLimit": "0.76",
+       "ciUpperLimit": "1.06"
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Number of Participants With Myocardial Infarction",
+     "paramType": "COUNT_OF_PARTICIPANTS",
+     "unitOfMeasure": "Participants",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Active Colchicine"
+      },
+      {
+       "id": "OG001",
+       "title": "Active Placebo"
+      }
+     ],
+     "denoms": [
+      {
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "1608"
+        },
+        {
+         "groupId": "OG001",
+         "value": "1601"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "13"
+          },
+          {
+           "groupId": "OG001",
+           "value": "15"
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "analyses": [
+      {
+       "nonInferiorityType": "SUPERIORITY",
+       "pValue": "0.69",
+       "paramType": "Hazard Ratio (HR)",
+       "paramValue": "0.86",
+       "ciPctValue": "95",
+       "ciLowerLimit": "0.41",
+       "ciUpperLimit": "1.81"
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Time to Chest Tube Removal, Days",
+     "paramType": "MEDIAN",
+     "unitOfMeasure": "Days",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Active Colchicine"
+      },
+      {
+       "id": "OG001",
+       "title": "Active Placebo"
+      }
+     ],
+     "denoms": [
+      {
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "1608"
+        },
+        {
+         "groupId": "OG001",
+         "value": "1601"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "4.0"
+          },
+          {
+           "groupId": "OG001",
+           "value": "4.0"
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "analyses": [
+      {
+       "nonInferiorityType": "SUPERIORITY",
+       "pValue": "0.27"
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Days in Hospital",
+     "paramType": "MEAN",
+     "unitOfMeasure": "Days",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Active Colchicine"
+      },
+      {
+       "id": "OG001",
+       "title": "Active Placebo"
+      }
+     ],
+     "denoms": [
+      {
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "1608"
+        },
+        {
+         "groupId": "OG001",
+         "value": "1601"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "5.0"
+          },
+          {
+           "groupId": "OG001",
+           "value": "5.0"
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "analyses": [
+      {
+       "nonInferiorityType": "SUPERIORITY",
+       "pValue": "0.48"
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Nights in Step-down Unit",
+     "paramType": "MEDIAN",
+     "unitOfMeasure": "Nights",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Active Colchicine"
+      },
+      {
+       "id": "OG001",
+       "title": "Active Placebo"
+      }
+     ],
+     "denoms": [
+      {
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "1608"
+        },
+        {
+         "groupId": "OG001",
+         "value": "1601"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "1.0"
+          },
+          {
+           "groupId": "OG001",
+           "value": "1.0"
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "analyses": [
+      {
+       "nonInferiorityType": "SUPERIORITY",
+       "pValue": "0.56"
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Nights in Intensive Care Unit",
+     "paramType": "MEDIAN",
+     "unitOfMeasure": "Nights",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Active Colchicine"
+      },
+      {
+       "id": "OG001",
+       "title": "Active Placebo"
+      }
+     ],
+     "denoms": [
+      {
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "1608"
+        },
+        {
+         "groupId": "OG001",
+         "value": "1601"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "0.0"
+          },
+          {
+           "groupId": "OG001",
+           "value": "0.0"
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "analyses": [
+      {
+       "nonInferiorityType": "SUPERIORITY",
+       "pValue": "0.91"
+      }
+     ]
+    },
+    {
+     "type": "OTHER_PRE_SPECIFIED",
+     "title": "Tertiary Outcome: Number of Participants With All-cause Death",
+     "paramType": "COUNT_OF_PARTICIPANTS",
+     "unitOfMeasure": "Participants",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Active Colchicine"
+      },
+      {
+       "id": "OG001",
+       "title": "Active Placebo"
+      }
+     ],
+     "denoms": [
+      {
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "1608"
+        },
+        {
+         "groupId": "OG001",
+         "value": "1601"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "7"
+          },
+          {
+           "groupId": "OG001",
+           "value": "11"
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "analyses": [
+      {
+       "nonInferiorityType": "SUPERIORITY",
+       "pValue": "0.35",
+       "paramType": "Hazard Ratio (HR)",
+       "paramValue": "0.63",
+       "ciPctValue": "95",
+       "ciLowerLimit": "0.25",
+       "ciUpperLimit": "1.63"
+      }
+     ]
+    },
+    {
+     "type": "OTHER_PRE_SPECIFIED",
+     "title": "Tertiary Outcome: Number of Participants With Deep Venous Thrombosis or Pulmonary Embolism",
+     "paramType": "COUNT_OF_PARTICIPANTS",
+     "unitOfMeasure": "Participants",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Active Colchicine"
+      },
+      {
+       "id": "OG001",
+       "title": "Active Placebo"
+      }
+     ],
+     "denoms": [
+      {
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "1608"
+        },
+        {
+         "groupId": "OG001",
+         "value": "1601"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "15"
+          },
+          {
+           "groupId": "OG001",
+           "value": "6"
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "analyses": [
+      {
+       "nonInferiorityType": "SUPERIORITY",
+       "pValue": "0.058",
+       "paramType": "Hazard Ratio (HR)",
+       "paramValue": "2.5",
+       "ciPctValue": "95",
+       "ciLowerLimit": "0.97",
+       "ciUpperLimit": "6.44"
+      }
+     ]
+    },
+    {
+     "type": "OTHER_PRE_SPECIFIED",
+     "title": "Tertiary Outcome: Number of Participants With Composite of Life-threatening or Major Bleeding",
+     "paramType": "COUNT_OF_PARTICIPANTS",
+     "unitOfMeasure": "Participants",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Active Colchicine"
+      },
+      {
+       "id": "OG001",
+       "title": "Active Placebo"
+      }
+     ],
+     "denoms": [
+      {
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "1608"
+        },
+        {
+         "groupId": "OG001",
+         "value": "1601"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "47"
+          },
+          {
+           "groupId": "OG001",
+           "value": "52"
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "analyses": [
+      {
+       "nonInferiorityType": "SUPERIORITY",
+       "pValue": "0.59",
+       "paramType": "Hazard Ratio (HR)",
+       "paramValue": "0.9",
+       "ciPctValue": "95",
+       "ciLowerLimit": "0.6",
+       "ciUpperLimit": "1.33"
+      }
+     ]
+    },
+    {
+     "type": "OTHER_PRE_SPECIFIED",
+     "title": "Tertiary Outcome: Days Alive and at Home",
+     "paramType": "MEDIAN",
+     "unitOfMeasure": "Days",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Active Colchicine"
+      },
+      {
+       "id": "OG001",
+       "title": "Active Placebo"
+      }
+     ],
+     "denoms": [
+      {
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "1608"
+        },
+        {
+         "groupId": "OG001",
+         "value": "1601"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "10"
+          },
+          {
+           "groupId": "OG001",
+           "value": "10"
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "analyses": [
+      {
+       "nonInferiorityType": "SUPERIORITY",
+       "pValue": "0.99"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

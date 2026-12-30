@@ -1,0 +1,374 @@
+{
+ "protocolSection": {
+  "identificationModule": {
+   "nctId": "NCT02540993",
+   "acronym": "FIDELIO-DKD"
+  }
+ },
+ "resultsSection": {
+  "outcomeMeasuresModule": {
+   "outcomeMeasures": [
+    {
+     "type": "PRIMARY",
+     "title": "The First Occurrence of the Composite Endpoint of Onset of Kidney Failure, a Sustained Decrease of eGFR ≥40% From Baseline Over at Least 4 Weeks, or Renal Death",
+     "populationDescription": "Full analysis set",
+     "paramType": "COUNT_OF_PARTICIPANTS",
+     "unitOfMeasure": "Participants",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Finerenone"
+      },
+      {
+       "id": "OG001",
+       "title": "Placebo"
+      }
+     ],
+     "denoms": [
+      {
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "2833"
+        },
+        {
+         "groupId": "OG001",
+         "value": "2841"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "504"
+          },
+          {
+           "groupId": "OG001",
+           "value": "600"
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "analyses": [
+      {
+       "nonInferiorityType": "SUPERIORITY",
+       "pValue": "= 0.0014",
+       "paramType": "Hazard Ratio (HR)",
+       "paramValue": "0.825",
+       "ciPctValue": "95",
+       "ciLowerLimit": "0.732",
+       "ciUpperLimit": "0.928"
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "The First Occurrence of the Composite Endpoint of Cardiovascular Death, Non-fatal Myocardial Infarction, Non-fatal Stroke, or Hospitalization for Heart Failure",
+     "populationDescription": "Full analysis set",
+     "paramType": "COUNT_OF_PARTICIPANTS",
+     "unitOfMeasure": "Participants",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Finerenone"
+      },
+      {
+       "id": "OG001",
+       "title": "Placebo"
+      }
+     ],
+     "denoms": [
+      {
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "2833"
+        },
+        {
+         "groupId": "OG001",
+         "value": "2841"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "367"
+          },
+          {
+           "groupId": "OG001",
+           "value": "420"
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "analyses": [
+      {
+       "nonInferiorityType": "SUPERIORITY",
+       "pValue": "= 0.0339",
+       "paramType": "Hazard Ratio (HR)",
+       "paramValue": "0.860",
+       "ciPctValue": "95",
+       "ciLowerLimit": "0.747",
+       "ciUpperLimit": "0.989"
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "All-cause Mortality",
+     "populationDescription": "Full analysis set",
+     "paramType": "COUNT_OF_PARTICIPANTS",
+     "unitOfMeasure": "Participants",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Finerenone"
+      },
+      {
+       "id": "OG001",
+       "title": "Placebo"
+      }
+     ],
+     "denoms": [
+      {
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "2833"
+        },
+        {
+         "groupId": "OG001",
+         "value": "2841"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "219"
+          },
+          {
+           "groupId": "OG001",
+           "value": "244"
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "analyses": [
+      {
+       "nonInferiorityType": "SUPERIORITY",
+       "pValue": "= 0.2348",
+       "paramType": "Hazard Ratio (HR)",
+       "paramValue": "0.895",
+       "ciPctValue": "95",
+       "ciLowerLimit": "0.746",
+       "ciUpperLimit": "1.075"
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "All-cause Hospitalization",
+     "populationDescription": "Full analysis set",
+     "paramType": "COUNT_OF_PARTICIPANTS",
+     "unitOfMeasure": "Participants",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Finerenone"
+      },
+      {
+       "id": "OG001",
+       "title": "Placebo"
+      }
+     ],
+     "denoms": [
+      {
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "2833"
+        },
+        {
+         "groupId": "OG001",
+         "value": "2841"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "1263"
+          },
+          {
+           "groupId": "OG001",
+           "value": "1321"
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "analyses": [
+      {
+       "nonInferiorityType": "SUPERIORITY",
+       "pValue": "= 0.1623",
+       "paramType": "Hazard Ratio (HR)",
+       "paramValue": "0.946",
+       "ciPctValue": "95",
+       "ciLowerLimit": "0.876",
+       "ciUpperLimit": "1.022"
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Change in Urinary Albumin-to-creatinine Ratio (UACR) From Baseline to Month 4",
+     "populationDescription": "Subjects in full analysis set with measurements available within the time window of Month 4",
+     "paramType": "LEAST_SQUARES_MEAN",
+     "unitOfMeasure": "Ratio",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Finerenone"
+      },
+      {
+       "id": "OG001",
+       "title": "Placebo"
+      }
+     ],
+     "denoms": [
+      {
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "2711"
+        },
+        {
+         "groupId": "OG001",
+         "value": "2705"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "0.655"
+          },
+          {
+           "groupId": "OG001",
+           "value": "0.952"
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "analyses": [
+      {
+       "nonInferiorityType": "SUPERIORITY",
+       "pValue": "< 0.0001",
+       "paramType": "Ratio of least squares means",
+       "paramValue": "0.688",
+       "ciPctValue": "95",
+       "ciLowerLimit": "0.662",
+       "ciUpperLimit": "0.715"
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "The First Occurrence of the Composite Endpoint of Onset of Kidney Failure, a Sustained Decrease in eGFR of ≥57% From Baseline Over at Least 4 Weeks, or Renal Death",
+     "populationDescription": "Full analysis set",
+     "paramType": "COUNT_OF_PARTICIPANTS",
+     "unitOfMeasure": "Participants",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Finerenone"
+      },
+      {
+       "id": "OG001",
+       "title": "Placebo"
+      }
+     ],
+     "denoms": [
+      {
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "2833"
+        },
+        {
+         "groupId": "OG001",
+         "value": "2841"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "252"
+          },
+          {
+           "groupId": "OG001",
+           "value": "326"
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "analyses": [
+      {
+       "nonInferiorityType": "SUPERIORITY",
+       "pValue": "= 0.0012",
+       "paramType": "Hazard Ratio (HR)",
+       "paramValue": "0.763",
+       "ciPctValue": "95",
+       "ciLowerLimit": "0.648",
+       "ciUpperLimit": "0.900"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

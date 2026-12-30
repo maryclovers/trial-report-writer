@@ -1,0 +1,736 @@
+{
+ "protocolSection": {
+  "identificationModule": {
+   "nctId": "NCT01215253",
+   "acronym": "RAID"
+  }
+ },
+ "resultsSection": {
+  "outcomeMeasuresModule": {
+   "outcomeMeasures": [
+    {
+     "type": "PRIMARY",
+     "title": "Number of Patients With Ventricular Tachycardia (VT) or Ventricular Fibrillation (VF) or Death",
+     "populationDescription": "This outcome measure was an intent-to-treat analysis therefore all randomized subjects were included.",
+     "paramType": "COUNT_OF_PARTICIPANTS",
+     "unitOfMeasure": "Participants",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Ranolazine"
+      },
+      {
+       "id": "OG001",
+       "title": "Placebo"
+      }
+     ],
+     "denoms": [
+      {
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "510"
+        },
+        {
+         "groupId": "OG001",
+         "value": "502"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "174"
+          },
+          {
+           "groupId": "OG001",
+           "value": "198"
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "analyses": [
+      {
+       "nonInferiorityType": "SUPERIORITY",
+       "pValue": "0.117",
+       "paramType": "Hazard Ratio (HR)",
+       "paramValue": "0.84",
+       "ciPctValue": "95",
+       "ciLowerLimit": "0.67",
+       "ciUpperLimit": "1.05"
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Number of Patients With VT or VF Requiring ICD Shock or Death",
+     "populationDescription": "This outcome measure was an intent-to-treat analysis therefore all randomized subjects were included.",
+     "paramType": "COUNT_OF_PARTICIPANTS",
+     "unitOfMeasure": "Participants",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Ranolazine"
+      },
+      {
+       "id": "OG001",
+       "title": "Placebo"
+      }
+     ],
+     "denoms": [
+      {
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "510"
+        },
+        {
+         "groupId": "OG001",
+         "value": "502"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "131"
+          },
+          {
+           "groupId": "OG001",
+           "value": "145"
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "analyses": [
+      {
+       "nonInferiorityType": "SUPERIORITY",
+       "pValue": "0.891",
+       "paramType": "Hazard Ratio (HR)",
+       "paramValue": "0.98",
+       "ciPctValue": "95",
+       "ciLowerLimit": "0.76",
+       "ciUpperLimit": "1.26"
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Number of Recurrent Episodes of VT or VF Requiring Antitachycardia Pacing (ATP) or ICD Shock Therapies",
+     "populationDescription": "This outcome measure was an intent-to-treat analysis therefore all randomized subjects were included.",
+     "paramType": "COUNT_OF_UNITS",
+     "unitOfMeasure": "VT/VF events",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Ranolazine"
+      },
+      {
+       "id": "OG001",
+       "title": "Placebo"
+      }
+     ],
+     "denoms": [
+      {
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "510"
+        },
+        {
+         "groupId": "OG001",
+         "value": "502"
+        }
+       ]
+      },
+      {
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "741"
+        },
+        {
+         "groupId": "OG001",
+         "value": "986"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "433"
+          },
+          {
+           "groupId": "OG001",
+           "value": "650"
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "analyses": [
+      {
+       "nonInferiorityType": "SUPERIORITY",
+       "pValue": "0.028",
+       "paramType": "Hazard Ratio (HR)",
+       "paramValue": "0.70",
+       "ciPctValue": "95",
+       "ciLowerLimit": "0.51",
+       "ciUpperLimit": "0.96"
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Number of Patients With First Inappropriate ICD Shock",
+     "populationDescription": "This outcome measure was an intent-to-treat analysis therefore all randomized subjects were included.",
+     "paramType": "COUNT_OF_PARTICIPANTS",
+     "unitOfMeasure": "Participants",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Ranolazine"
+      },
+      {
+       "id": "OG001",
+       "title": "Placebo"
+      }
+     ],
+     "denoms": [
+      {
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "510"
+        },
+        {
+         "groupId": "OG001",
+         "value": "502"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "16"
+          },
+          {
+           "groupId": "OG001",
+           "value": "20"
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "analyses": [
+      {
+       "nonInferiorityType": "SUPERIORITY",
+       "pValue": "0.398",
+       "paramType": "Hazard Ratio (HR)",
+       "paramValue": "0.75",
+       "ciPctValue": "95",
+       "ciLowerLimit": "0.38",
+       "ciUpperLimit": "1.47"
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Number of Patients With Hospitalization for Cardiac Causes or Death, Whichever Occurred First.",
+     "populationDescription": "This outcome measure was an intent-to-treat analysis therefore all randomized subjects were included.",
+     "paramType": "COUNT_OF_PARTICIPANTS",
+     "unitOfMeasure": "Participants",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Ranolazine"
+      },
+      {
+       "id": "OG001",
+       "title": "Placebo"
+      }
+     ],
+     "denoms": [
+      {
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "510"
+        },
+        {
+         "groupId": "OG001",
+         "value": "502"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "237"
+          },
+          {
+           "groupId": "OG001",
+           "value": "222"
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "analyses": [
+      {
+       "nonInferiorityType": "SUPERIORITY",
+       "pValue": "0.316",
+       "paramType": "Hazard Ratio (HR)",
+       "paramValue": "1.10",
+       "ciPctValue": "95",
+       "ciLowerLimit": "0.91",
+       "ciUpperLimit": "1.34"
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Number of Patients With Heart Failure Hospitalization or Death, Whichever Occurred First",
+     "populationDescription": "This outcome measure was an intent-to-treat analysis therefore all randomized subjects were included.",
+     "paramType": "COUNT_OF_PARTICIPANTS",
+     "unitOfMeasure": "Participants",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Ranolazine"
+      },
+      {
+       "id": "OG001",
+       "title": "Placebo"
+      }
+     ],
+     "denoms": [
+      {
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "510"
+        },
+        {
+         "groupId": "OG001",
+         "value": "502"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "144"
+          },
+          {
+           "groupId": "OG001",
+           "value": "140"
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "analyses": [
+      {
+       "nonInferiorityType": "SUPERIORITY",
+       "pValue": "0.577",
+       "paramType": "Hazard Ratio (HR)",
+       "paramValue": "1.07",
+       "ciPctValue": "95",
+       "ciLowerLimit": "0.84",
+       "ciUpperLimit": "1.37"
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Death",
+     "populationDescription": "This outcome measure was an intent-to-treat analysis therefore all randomized subjects were included.",
+     "paramType": "COUNT_OF_PARTICIPANTS",
+     "unitOfMeasure": "Participants",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Ranolazine"
+      },
+      {
+       "id": "OG001",
+       "title": "Placebo"
+      }
+     ],
+     "denoms": [
+      {
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "510"
+        },
+        {
+         "groupId": "OG001",
+         "value": "502"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "70"
+          },
+          {
+           "groupId": "OG001",
+           "value": "78"
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "analyses": [
+      {
+       "nonInferiorityType": "SUPERIORITY",
+       "pValue": "0.871",
+       "paramType": "Hazard Ratio (HR)",
+       "paramValue": "0.97",
+       "ciPctValue": "95",
+       "ciLowerLimit": "0.69",
+       "ciUpperLimit": "1.37"
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Mean Meters Walked in 6 Minutes",
+     "populationDescription": "Data was not collected on 86 patients in the placebo arm and 99 patients in the Ranolazine arm.",
+     "paramType": "MEAN",
+     "unitOfMeasure": "meters",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Ranolazine"
+      },
+      {
+       "id": "OG001",
+       "title": "Placebo"
+      }
+     ],
+     "denoms": [
+      {
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "325"
+        },
+        {
+         "groupId": "OG001",
+         "value": "353"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "314"
+          },
+          {
+           "groupId": "OG001",
+           "value": "309"
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "analyses": [
+      {
+       "nonInferiorityType": "SUPERIORITY",
+       "pValue": "0.508"
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Quality of Life Measured by the Kansas City Cardiomyopathy Questionnaire (KCCQ)",
+     "populationDescription": "Data was not collected in 42 patients in the placebo arm and 61 patients in the Ranolazine arm.",
+     "paramType": "MEAN",
+     "unitOfMeasure": "units on a scale",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Ranolazine"
+      },
+      {
+       "id": "OG001",
+       "title": "Placebo"
+      }
+     ],
+     "denoms": [
+      {
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "363"
+        },
+        {
+         "groupId": "OG001",
+         "value": "397"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "73.6"
+          },
+          {
+           "groupId": "OG001",
+           "value": "72.8"
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "analyses": [
+      {
+       "nonInferiorityType": "SUPERIORITY",
+       "pValue": "0.948"
+      }
+     ]
+    },
+    {
+     "type": "OTHER_PRE_SPECIFIED",
+     "title": "Number of Patients Whose First VT/VF Required Antitachycardia Pacing (ATP)",
+     "populationDescription": "This outcome measure was an intent-to-treat analysis therefore all randomized subjects were included.",
+     "paramType": "COUNT_OF_PARTICIPANTS",
+     "unitOfMeasure": "Participants",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Ranolazine"
+      },
+      {
+       "id": "OG001",
+       "title": "Placebo"
+      }
+     ],
+     "denoms": [
+      {
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "510"
+        },
+        {
+         "groupId": "OG001",
+         "value": "502"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "92"
+          },
+          {
+           "groupId": "OG001",
+           "value": "117"
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "analyses": [
+      {
+       "nonInferiorityType": "SUPERIORITY",
+       "pValue": "0.038",
+       "paramType": "Hazard Ratio (HR)",
+       "paramValue": "0.73",
+       "ciPctValue": "95",
+       "ciLowerLimit": "0.55",
+       "ciUpperLimit": "0.98"
+      }
+     ]
+    },
+    {
+     "type": "OTHER_PRE_SPECIFIED",
+     "title": "Number of Patients Whose First VT/VF Required ICD Shock",
+     "populationDescription": "This outcome measure was an intent-to-treat analysis therefore all randomized subjects were included.",
+     "paramType": "COUNT_OF_PARTICIPANTS",
+     "unitOfMeasure": "Participants",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Ranolazine"
+      },
+      {
+       "id": "OG001",
+       "title": "Placebo"
+      }
+     ],
+     "denoms": [
+      {
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "510"
+        },
+        {
+         "groupId": "OG001",
+         "value": "502"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "79"
+          },
+          {
+           "groupId": "OG001",
+           "value": "84"
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "analyses": [
+      {
+       "nonInferiorityType": "SUPERIORITY",
+       "pValue": "0.947",
+       "paramType": "Hazard Ratio (HR)",
+       "paramValue": "1.01",
+       "ciPctValue": "95",
+       "ciLowerLimit": "0.73",
+       "ciUpperLimit": "1.41"
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Number of Recurrent Inappropriate ICD Shocks",
+     "populationDescription": "This outcome measure was an intent-to-treat analysis therefore all randomized subjects were included.",
+     "paramType": "NUMBER",
+     "unitOfMeasure": "events",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Ranolazine"
+      },
+      {
+       "id": "OG001",
+       "title": "Placebo"
+      }
+     ],
+     "denoms": [
+      {
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "510"
+        },
+        {
+         "groupId": "OG001",
+         "value": "502"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "19"
+          },
+          {
+           "groupId": "OG001",
+           "value": "26"
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "analyses": [
+      {
+       "nonInferiorityType": "SUPERIORITY",
+       "pValue": "0.414",
+       "paramType": "Hazard Ratio (HR)",
+       "paramValue": "0.74",
+       "ciPctValue": "95",
+       "ciLowerLimit": "0.36",
+       "ciUpperLimit": "1.52"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

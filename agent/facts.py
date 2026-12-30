@@ -123,6 +123,8 @@ def why_not(m, groups):
 
     anything I am not sure how to read gets skipped and listed. guessing is worse.
     """
+    if not m.get("paramType") or not m.get("groups") or not m.get("classes") or not m.get("denoms"):
+        return "the registry has no results for it yet"
     if m["paramType"] not in ("COUNT_OF_PARTICIPANTS", "NUMBER"):
         return "it is an average, and this version covers event counts and rates"
     if m["paramType"] == "NUMBER" and " per " not in m["unitOfMeasure"].lower():
@@ -156,7 +158,7 @@ def load_trial(file):
     measures = record.get("resultsSection", {}).get("outcomeMeasuresModule", {}).get("outcomeMeasures")
     if not measures:
         raise ValueError(f"{about['nctId']} has no posted results, so there is nothing to write up")
-    first = next((m for m in measures if len(m["groups"]) == 2), None)
+    first = next((m for m in measures if len(m.get("groups", [])) == 2), None)
     if first is None:
         raise ValueError(f"{about['nctId']} does not compare two groups, which is all this version covers")
     groups = {letter: g["title"] for letter, g in zip("ab", first["groups"])}

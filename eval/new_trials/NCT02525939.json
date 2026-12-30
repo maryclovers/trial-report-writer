@@ -1,0 +1,194 @@
+{
+ "protocolSection": {
+  "identificationModule": {
+   "nctId": "NCT02525939",
+   "acronym": "dal-GenE"
+  }
+ },
+ "resultsSection": {
+  "outcomeMeasuresModule": {
+   "outcomeMeasures": [
+    {
+     "type": "PRIMARY",
+     "title": "Composite of Cardiovascular Death, Resuscitated Cardiac Arrest, Non-Fatal Myocardial Infarction, and Non-Fatal Stroke",
+     "populationDescription": "All subjects randomized to treatment",
+     "paramType": "COUNT_OF_PARTICIPANTS",
+     "unitOfMeasure": "Participants",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Placebo"
+      },
+      {
+       "id": "OG001",
+       "title": "Dalcetrapib"
+      }
+     ],
+     "denoms": [
+      {
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "3076"
+        },
+        {
+         "groupId": "OG001",
+         "value": "3071"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "327"
+          },
+          {
+           "groupId": "OG001",
+           "value": "292"
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "analyses": [
+      {
+       "nonInferiorityType": "SUPERIORITY",
+       "pValue": "0.12",
+       "paramType": "Hazard Ratio (HR)",
+       "paramValue": "0.88",
+       "ciPctValue": "95",
+       "ciLowerLimit": "0.75",
+       "ciUpperLimit": "1.03"
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Composite Endpoint of Cardiovascular Death, Resuscitated Cardiac Arrest, Non-Fatal Myocardial Infarction, Non-Fatal Stroke, Hospitalization for ACS (With Electrocardiogram Abnormalities) or Unanticipated Coronary Revascularization",
+     "populationDescription": "All subjects randomized to treatment",
+     "paramType": "COUNT_OF_PARTICIPANTS",
+     "unitOfMeasure": "Participants",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Placebo"
+      },
+      {
+       "id": "OG001",
+       "title": "Dalcetrapib"
+      }
+     ],
+     "denoms": [
+      {
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "3076"
+        },
+        {
+         "groupId": "OG001",
+         "value": "3071"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "471"
+          },
+          {
+           "groupId": "OG001",
+           "value": "471"
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "analyses": [
+      {
+       "nonInferiorityType": "SUPERIORITY",
+       "pValue": "0.95",
+       "paramType": "Hazard Ratio (HR)",
+       "paramValue": "1.00",
+       "ciPctValue": "95",
+       "ciLowerLimit": "0.88",
+       "ciUpperLimit": "1.13"
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Composite Endpoint of Cardiovascular Death, Resuscitated Cardiac Arrest, Non-Fatal Myocardial Infarction, Non-Fatal Stroke or Hospitalization for New or Worsening Heart Failure",
+     "populationDescription": "All subjects randomized to treatment",
+     "paramType": "COUNT_OF_PARTICIPANTS",
+     "unitOfMeasure": "Participants",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Placebo"
+      },
+      {
+       "id": "OG001",
+       "title": "Dalcetrapib"
+      }
+     ],
+     "denoms": [
+      {
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "3076"
+        },
+        {
+         "groupId": "OG001",
+         "value": "3071"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "346"
+          },
+          {
+           "groupId": "OG001",
+           "value": "321"
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "analyses": [
+      {
+       "nonInferiorityType": "SUPERIORITY",
+       "pValue": "0.27",
+       "paramType": "Hazard Ratio (HR)",
+       "paramValue": "0.92",
+       "ciPctValue": "95",
+       "ciLowerLimit": "0.79",
+       "ciUpperLimit": "1.07"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

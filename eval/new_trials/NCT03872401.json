@@ -1,0 +1,734 @@
+{
+ "protocolSection": {
+  "identificationModule": {
+   "nctId": "NCT03872401",
+   "acronym": "VESALIUS-CV"
+  }
+ },
+ "resultsSection": {
+  "outcomeMeasuresModule": {
+   "outcomeMeasures": [
+    {
+     "type": "PRIMARY",
+     "title": "Number of Participants Who Experienced Coronary Heart Disease (CHD) Death, Myocardial Infarction (MI), or Ischemic Stroke, Whichever Occurred First",
+     "populationDescription": "FAS included all randomized participants. All participants were analyzed according to their randomized treatment assignment.",
+     "paramType": "COUNT_OF_PARTICIPANTS",
+     "unitOfMeasure": "Participants",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Placebo Q2W"
+      },
+      {
+       "id": "OG001",
+       "title": "Evolocumab 140 mg Q2W"
+      }
+     ],
+     "denoms": [
+      {
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "6128"
+        },
+        {
+         "groupId": "OG001",
+         "value": "6129"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "443"
+          },
+          {
+           "groupId": "OG001",
+           "value": "336"
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "analyses": [
+      {
+       "nonInferiorityType": "SUPERIORITY",
+       "pValue": "< 0.001",
+       "paramType": "Hazard Ratio (HR)",
+       "paramValue": "0.75",
+       "ciPctValue": "95",
+       "ciLowerLimit": "0.65",
+       "ciUpperLimit": "0.86"
+      }
+     ]
+    },
+    {
+     "type": "PRIMARY",
+     "title": "Number of Participants Who Experienced CHD Death, MI, Ischemic Stroke, or Any Ischemia-driven Arterial Revascularization, Whichever Occurred First",
+     "populationDescription": "FAS included all randomized participants. All participants were analyzed according to their randomized treatment assignment.",
+     "paramType": "COUNT_OF_PARTICIPANTS",
+     "unitOfMeasure": "Participants",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Placebo Q2W"
+      },
+      {
+       "id": "OG001",
+       "title": "Evolocumab 140 mg Q2W"
+      }
+     ],
+     "denoms": [
+      {
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "6128"
+        },
+        {
+         "groupId": "OG001",
+         "value": "6129"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "907"
+          },
+          {
+           "groupId": "OG001",
+           "value": "747"
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "analyses": [
+      {
+       "nonInferiorityType": "SUPERIORITY",
+       "pValue": "< 0.001",
+       "paramType": "Hazard Ratio (HR)",
+       "paramValue": "0.81",
+       "ciPctValue": "95",
+       "ciLowerLimit": "0.73",
+       "ciUpperLimit": "0.89"
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Number of Participants Who Experienced MI, Ischemic Stroke, or Any Ischemia-driven Arterial Revascularization",
+     "populationDescription": "FAS included all randomized participants. All participants were analyzed according to their randomized treatment assignment.",
+     "paramType": "COUNT_OF_PARTICIPANTS",
+     "unitOfMeasure": "Participants",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Placebo Q2W"
+      },
+      {
+       "id": "OG001",
+       "title": "Evolocumab 140 mg Q2W"
+      }
+     ],
+     "denoms": [
+      {
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "6128"
+        },
+        {
+         "groupId": "OG001",
+         "value": "6129"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "834"
+          },
+          {
+           "groupId": "OG001",
+           "value": "674"
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "analyses": [
+      {
+       "nonInferiorityType": "SUPERIORITY",
+       "pValue": "< 0.001",
+       "paramType": "Hazard Ratio (HR)",
+       "paramValue": "0.79",
+       "ciPctValue": "95",
+       "ciLowerLimit": "0.72",
+       "ciUpperLimit": "0.88"
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Number of Participants Who Experienced CHD Death, MI, or Any Ischemia-driven Arterial Revascularization",
+     "populationDescription": "FAS included all randomized participants. All participants were analyzed according to their randomized treatment assignment.",
+     "paramType": "COUNT_OF_PARTICIPANTS",
+     "unitOfMeasure": "Participants",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Placebo Q2W"
+      },
+      {
+       "id": "OG001",
+       "title": "Evolocumab 140 mg Q2W"
+      }
+     ],
+     "denoms": [
+      {
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "6128"
+        },
+        {
+         "groupId": "OG001",
+         "value": "6129"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "819"
+          },
+          {
+           "groupId": "OG001",
+           "value": "664"
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "analyses": [
+      {
+       "nonInferiorityType": "SUPERIORITY",
+       "pValue": "< 0.001",
+       "paramType": "Hazard Ratio (HR)",
+       "paramValue": "0.79",
+       "ciPctValue": "95",
+       "ciLowerLimit": "0.72",
+       "ciUpperLimit": "0.88"
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Number of Participants Who Experienced Cardiovascular Death, MI, or Ischemic Stroke",
+     "populationDescription": "FAS included all randomized participants. All participants were analyzed according to their randomized treatment assignment.",
+     "paramType": "COUNT_OF_PARTICIPANTS",
+     "unitOfMeasure": "Participants",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Placebo Q2W"
+      },
+      {
+       "id": "OG001",
+       "title": "Evolocumab 140 mg Q2W"
+      }
+     ],
+     "denoms": [
+      {
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "6128"
+        },
+        {
+         "groupId": "OG001",
+         "value": "6129"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "503"
+          },
+          {
+           "groupId": "OG001",
+           "value": "374"
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "analyses": [
+      {
+       "nonInferiorityType": "SUPERIORITY",
+       "pValue": "< 0.001",
+       "paramType": "Hazard Ratio (HR)",
+       "paramValue": "0.73",
+       "ciPctValue": "95",
+       "ciLowerLimit": "0.64",
+       "ciUpperLimit": "0.84"
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Number of Participants Who Experienced CHD Death or MI",
+     "populationDescription": "FAS included all randomized participants. All participants were analyzed according to their randomized treatment assignment.",
+     "paramType": "COUNT_OF_PARTICIPANTS",
+     "unitOfMeasure": "Participants",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Placebo Q2W"
+      },
+      {
+       "id": "OG001",
+       "title": "Evolocumab 140 mg Q2W"
+      }
+     ],
+     "denoms": [
+      {
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "6128"
+        },
+        {
+         "groupId": "OG001",
+         "value": "6129"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "313"
+          },
+          {
+           "groupId": "OG001",
+           "value": "232"
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "analyses": [
+      {
+       "nonInferiorityType": "SUPERIORITY",
+       "pValue": "< 0.001",
+       "paramType": "Hazard Ratio (HR)",
+       "paramValue": "0.73",
+       "ciPctValue": "95",
+       "ciLowerLimit": "0.62",
+       "ciUpperLimit": "0.87"
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Number of Participants Who Experienced MI",
+     "populationDescription": "FAS included all randomized participants. All participants were analyzed according to their randomized treatment assignment.",
+     "paramType": "COUNT_OF_PARTICIPANTS",
+     "unitOfMeasure": "Participants",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Placebo Q2W"
+      },
+      {
+       "id": "OG001",
+       "title": "Evolocumab 140 mg Q2W"
+      }
+     ],
+     "denoms": [
+      {
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "6128"
+        },
+        {
+         "groupId": "OG001",
+         "value": "6129"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "229"
+          },
+          {
+           "groupId": "OG001",
+           "value": "149"
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "analyses": [
+      {
+       "nonInferiorityType": "SUPERIORITY",
+       "pValue": "< 0.001",
+       "paramType": "Hazard Ratio (HR)",
+       "paramValue": "0.64",
+       "ciPctValue": "95",
+       "ciLowerLimit": "0.52",
+       "ciUpperLimit": "0.79"
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Number of Participants Who Experienced Any Ischemia-driven Arterial Revascularization",
+     "populationDescription": "FAS included all randomized participants. All participants were analyzed according to their randomized treatment assignment.",
+     "paramType": "COUNT_OF_PARTICIPANTS",
+     "unitOfMeasure": "Participants",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Placebo Q2W"
+      },
+      {
+       "id": "OG001",
+       "title": "Evolocumab 140 mg Q2W"
+      }
+     ],
+     "denoms": [
+      {
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "6128"
+        },
+        {
+         "groupId": "OG001",
+         "value": "6129"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "699"
+          },
+          {
+           "groupId": "OG001",
+           "value": "561"
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "analyses": [
+      {
+       "nonInferiorityType": "SUPERIORITY",
+       "pValue": "< 0.001",
+       "paramType": "Hazard Ratio (HR)",
+       "paramValue": "0.79",
+       "ciPctValue": "95",
+       "ciLowerLimit": "0.70",
+       "ciUpperLimit": "0.88"
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Number of Participants Who Experienced CHD Death",
+     "populationDescription": "FAS included all randomized participants. All participants were analyzed according to their randomized treatment assignment.",
+     "paramType": "COUNT_OF_PARTICIPANTS",
+     "unitOfMeasure": "Participants",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Placebo Q2W"
+      },
+      {
+       "id": "OG001",
+       "title": "Evolocumab 140 mg Q2W"
+      }
+     ],
+     "denoms": [
+      {
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "6128"
+        },
+        {
+         "groupId": "OG001",
+         "value": "6129"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "117"
+          },
+          {
+           "groupId": "OG001",
+           "value": "105"
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "analyses": [
+      {
+       "nonInferiorityType": "SUPERIORITY",
+       "pValue": "= 0.39",
+       "paramType": "Hazard Ratio (HR)",
+       "paramValue": "0.89",
+       "ciPctValue": "95",
+       "ciLowerLimit": "0.68",
+       "ciUpperLimit": "1.16"
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Number of Participants Who Experienced Cardiovascular Death",
+     "populationDescription": "FAS included all randomized participants. All participants were analyzed according to their randomized treatment assignment.",
+     "paramType": "COUNT_OF_PARTICIPANTS",
+     "unitOfMeasure": "Participants",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Placebo Q2W"
+      },
+      {
+       "id": "OG001",
+       "title": "Evolocumab 140 mg Q2W"
+      }
+     ],
+     "denoms": [
+      {
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "6128"
+        },
+        {
+         "groupId": "OG001",
+         "value": "6129"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "195"
+          },
+          {
+           "groupId": "OG001",
+           "value": "156"
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "analyses": [
+      {
+       "nonInferiorityType": "SUPERIORITY",
+       "pValue": "= 0.031",
+       "paramType": "Hazard Ratio (HR)",
+       "paramValue": "0.79",
+       "ciPctValue": "95",
+       "ciLowerLimit": "0.64",
+       "ciUpperLimit": "0.98"
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Number of Participants Who Died Due to Any Cause",
+     "populationDescription": "FAS included all randomized participants. All participants were analyzed according to their randomized treatment assignment.",
+     "paramType": "COUNT_OF_PARTICIPANTS",
+     "unitOfMeasure": "Participants",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Placebo Q2W"
+      },
+      {
+       "id": "OG001",
+       "title": "Evolocumab 140 mg Q2W"
+      }
+     ],
+     "denoms": [
+      {
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "6128"
+        },
+        {
+         "groupId": "OG001",
+         "value": "6129"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "539"
+          },
+          {
+           "groupId": "OG001",
+           "value": "434"
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "analyses": [
+      {
+       "nonInferiorityType": "SUPERIORITY",
+       "pValue": "< 0.001",
+       "paramType": "Hazard Ratio (HR)",
+       "paramValue": "0.80",
+       "ciPctValue": "95",
+       "ciLowerLimit": "0.70",
+       "ciUpperLimit": "0.91"
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Number of Participants Who Experienced Ischemic Stroke",
+     "populationDescription": "FAS included all randomized participants. All participants were analyzed according to their randomized treatment assignment.",
+     "paramType": "COUNT_OF_PARTICIPANTS",
+     "unitOfMeasure": "Participants",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Placebo Q2W"
+      },
+      {
+       "id": "OG001",
+       "title": "Evolocumab 140 mg Q2W"
+      }
+     ],
+     "denoms": [
+      {
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "6128"
+        },
+        {
+         "groupId": "OG001",
+         "value": "6129"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "144"
+          },
+          {
+           "groupId": "OG001",
+           "value": "115"
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "analyses": [
+      {
+       "nonInferiorityType": "SUPERIORITY",
+       "pValue": "= 0.062",
+       "paramType": "Hazard Ratio (HR)",
+       "paramValue": "0.79",
+       "ciPctValue": "95",
+       "ciLowerLimit": "0.62",
+       "ciUpperLimit": "1.01"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

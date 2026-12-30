@@ -1,0 +1,368 @@
+{
+ "protocolSection": {
+  "identificationModule": {
+   "nctId": "NCT03036124",
+   "acronym": "DAPA-HF"
+  }
+ },
+ "resultsSection": {
+  "outcomeMeasuresModule": {
+   "outcomeMeasures": [
+    {
+     "type": "PRIMARY",
+     "title": "Subjects Included in the Composite Endpoint of CV Death, Hospitalization Due to Heart Failure or Urgent Visit Due to Heart Failure.",
+     "paramType": "COUNT_OF_PARTICIPANTS",
+     "unitOfMeasure": "Participants",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Dapa 10 mg"
+      },
+      {
+       "id": "OG001",
+       "title": "Placebo"
+      }
+     ],
+     "denoms": [
+      {
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "2373"
+        },
+        {
+         "groupId": "OG001",
+         "value": "2371"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "386"
+          },
+          {
+           "groupId": "OG001",
+           "value": "502"
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "analyses": [
+      {
+       "nonInferiorityType": "SUPERIORITY",
+       "pValue": "<0.0001",
+       "paramType": "Hazard Ratio (HR)",
+       "paramValue": "0.74",
+       "ciPctValue": "95",
+       "ciLowerLimit": "0.65",
+       "ciUpperLimit": "0.85"
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Subjects Included in the Composite Endpoint of CV Death or Hospitalization Due to Heart Failure.",
+     "paramType": "COUNT_OF_PARTICIPANTS",
+     "unitOfMeasure": "Participants",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Dapa 10 mg"
+      },
+      {
+       "id": "OG001",
+       "title": "Placebo"
+      }
+     ],
+     "denoms": [
+      {
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "2373"
+        },
+        {
+         "groupId": "OG001",
+         "value": "2371"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "382"
+          },
+          {
+           "groupId": "OG001",
+           "value": "495"
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "analyses": [
+      {
+       "nonInferiorityType": "SUPERIORITY",
+       "pValue": "<0.0001",
+       "paramType": "Hazard Ratio (HR)",
+       "paramValue": "0.75",
+       "ciPctValue": "95",
+       "ciLowerLimit": "0.65",
+       "ciUpperLimit": "0.85"
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Events Included in the Composite Endpoint of Recurrent Hospitalizations Due to Heart Failure and CV Death.",
+     "paramType": "NUMBER",
+     "unitOfMeasure": "events",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Dapa 10 mg"
+      },
+      {
+       "id": "OG001",
+       "title": "Placebo"
+      }
+     ],
+     "denoms": [
+      {
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "2373"
+        },
+        {
+         "groupId": "OG001",
+         "value": "2371"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "567"
+          },
+          {
+           "groupId": "OG001",
+           "value": "742"
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "analyses": [
+      {
+       "nonInferiorityType": "SUPERIORITY",
+       "pValue": "0.0002",
+       "paramType": "Rate Ratio (RR)",
+       "paramValue": "0.75",
+       "ciPctValue": "95",
+       "ciLowerLimit": "0.65",
+       "ciUpperLimit": "0.88"
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Change From Baseline in the KCCQ Total Symptom Score",
+     "paramType": "MEAN",
+     "unitOfMeasure": "Scores on a scale",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Dapa 10 mg"
+      },
+      {
+       "id": "OG001",
+       "title": "Placebo"
+      }
+     ],
+     "denoms": [
+      {
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "2373"
+        },
+        {
+         "groupId": "OG001",
+         "value": "2371"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "6.1"
+          },
+          {
+           "groupId": "OG001",
+           "value": "3.3"
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "analyses": [
+      {
+       "nonInferiorityType": "SUPERIORITY",
+       "pValue": "<0.0001",
+       "paramType": "Win Ratio (WR)",
+       "paramValue": "1.18",
+       "ciPctValue": "95",
+       "ciLowerLimit": "1.11",
+       "ciUpperLimit": "1.26"
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Subjects Included in the Composite Endpoint of ≥50% Sustained Decline in eGFR, ESRD or Renal Death.",
+     "paramType": "COUNT_OF_PARTICIPANTS",
+     "unitOfMeasure": "Participants",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Dapa 10 mg"
+      },
+      {
+       "id": "OG001",
+       "title": "Placebo"
+      }
+     ],
+     "denoms": [
+      {
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "2373"
+        },
+        {
+         "groupId": "OG001",
+         "value": "2371"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "28"
+          },
+          {
+           "groupId": "OG001",
+           "value": "39"
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "analyses": [
+      {
+       "nonInferiorityType": "SUPERIORITY",
+       "pValue": "0.1681",
+       "paramType": "Hazard Ratio (HR)",
+       "paramValue": "0.71",
+       "ciPctValue": "95",
+       "ciLowerLimit": "0.44",
+       "ciUpperLimit": "1.16"
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Subjects Included in the Endpoint of All-cause Mortality.",
+     "paramType": "COUNT_OF_PARTICIPANTS",
+     "unitOfMeasure": "Participants",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Dapa 10 mg"
+      },
+      {
+       "id": "OG001",
+       "title": "Placebo"
+      }
+     ],
+     "denoms": [
+      {
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "2373"
+        },
+        {
+         "groupId": "OG001",
+         "value": "2371"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "276"
+          },
+          {
+           "groupId": "OG001",
+           "value": "329"
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "analyses": [
+      {
+       "nonInferiorityType": "SUPERIORITY",
+       "pValue": "0.0217",
+       "paramType": "Hazard Ratio (HR)",
+       "paramValue": "0.83",
+       "ciPctValue": "95",
+       "ciLowerLimit": "0.71",
+       "ciUpperLimit": "0.97"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

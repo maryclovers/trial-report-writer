@@ -30,8 +30,8 @@ def run(trial, writer):
         history.append({
             "attempt": attempt,
             "sentences": len(draft.sentences),
-            "refused": [{"text": draft.sentences[i].text, "why": why} for i, why in bad.items()],
-            "missing": list(missing.values()),
+            "refused": [{"outcome": draft.sentences[i].outcome, "text": draft.sentences[i].text, "why": why} for i, why in bad.items()],
+            "missing": {str(n): why for n, why in missing.items()},
         })
         if not bad and not missing:
             break

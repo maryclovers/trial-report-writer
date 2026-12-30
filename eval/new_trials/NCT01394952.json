@@ -1,0 +1,424 @@
+{
+ "protocolSection": {
+  "identificationModule": {
+   "nctId": "NCT01394952",
+   "acronym": "REWIND"
+  }
+ },
+ "resultsSection": {
+  "outcomeMeasuresModule": {
+   "outcomeMeasures": [
+    {
+     "type": "PRIMARY",
+     "title": "Number of Participants Who Experienced an Event For Time, From Randomization to First Occurrence of Cardiovascular Death, Non-fatal Myocardial Infarction, or Non-fatal Stroke (a Composite Cardiovascular Outcome)",
+     "populationDescription": "All randomized participants.",
+     "paramType": "COUNT_OF_PARTICIPANTS",
+     "unitOfMeasure": "Participants",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Placebo"
+      },
+      {
+       "id": "OG001",
+       "title": "Dulaglutide"
+      }
+     ],
+     "denoms": [
+      {
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "4952"
+        },
+        {
+         "groupId": "OG001",
+         "value": "4949"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "663"
+          },
+          {
+           "groupId": "OG001",
+           "value": "594"
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "analyses": [
+      {
+       "nonInferiorityType": "SUPERIORITY",
+       "pValue": "0.026",
+       "paramType": "Hazard Ratio (HR)",
+       "paramValue": "0.88",
+       "ciPctValue": "95.33",
+       "ciLowerLimit": "0.79",
+       "ciUpperLimit": "0.99"
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Number of Participants Who Experienced an Event for Time to First Occurrence After Randomization of Cardiovascular Death, Non-fatal Myocardial Infarction, or Non-fatal Stroke, Individually",
+     "populationDescription": "All randomized participants.",
+     "paramType": "COUNT_OF_PARTICIPANTS",
+     "unitOfMeasure": "Participants",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Placebo"
+      },
+      {
+       "id": "OG001",
+       "title": "Dulaglutide"
+      }
+     ],
+     "denoms": [
+      {
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "4952"
+        },
+        {
+         "groupId": "OG001",
+         "value": "4949"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "346"
+          },
+          {
+           "groupId": "OG001",
+           "value": "317"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "212"
+          },
+          {
+           "groupId": "OG001",
+           "value": "205"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "175"
+          },
+          {
+           "groupId": "OG001",
+           "value": "135"
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "analyses": [
+      {
+       "nonInferiorityType": "SUPERIORITY",
+       "pValue": "0.211",
+       "paramType": "Hazard Ratio (HR)",
+       "paramValue": "0.91",
+       "ciPctValue": "95",
+       "ciLowerLimit": "0.78",
+       "ciUpperLimit": "1.06"
+      },
+      {
+       "nonInferiorityType": "SUPERIORITY",
+       "pValue": "0.652",
+       "paramType": "Hazard Ratio (HR)",
+       "paramValue": "0.96",
+       "ciPctValue": "95",
+       "ciLowerLimit": "0.79",
+       "ciUpperLimit": "1.16"
+      },
+      {
+       "nonInferiorityType": "SUPERIORITY",
+       "pValue": "0.017",
+       "paramType": "Hazard Ratio (HR)",
+       "paramValue": "0.76",
+       "ciPctValue": "95",
+       "ciLowerLimit": "0.61",
+       "ciUpperLimit": "0.95"
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Number of Participants Who Experienced an Event for Time to All-cause Mortality",
+     "populationDescription": "All randomized participants.",
+     "paramType": "COUNT_OF_PARTICIPANTS",
+     "unitOfMeasure": "Participants",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Placebo"
+      },
+      {
+       "id": "OG001",
+       "title": "Dulaglutide"
+      }
+     ],
+     "denoms": [
+      {
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "4952"
+        },
+        {
+         "groupId": "OG001",
+         "value": "4949"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "592"
+          },
+          {
+           "groupId": "OG001",
+           "value": "536"
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "analyses": [
+      {
+       "nonInferiorityType": "SUPERIORITY",
+       "pValue": "0.067",
+       "paramType": "Hazard Ratio (HR)",
+       "paramValue": "0.90",
+       "ciPctValue": "95",
+       "ciLowerLimit": "0.80",
+       "ciUpperLimit": "1.01"
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Number of Participants Who Experienced an Event for Time to First Occurrence After Randomization of the Composite Microvascular Endpoint",
+     "populationDescription": "All randomized participants.",
+     "paramType": "COUNT_OF_PARTICIPANTS",
+     "unitOfMeasure": "Participants",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Placebo"
+      },
+      {
+       "id": "OG001",
+       "title": "Dulaglutide"
+      }
+     ],
+     "denoms": [
+      {
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "4952"
+        },
+        {
+         "groupId": "OG001",
+         "value": "4949"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "1241"
+          },
+          {
+           "groupId": "OG001",
+           "value": "1099"
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "analyses": [
+      {
+       "nonInferiorityType": "SUPERIORITY",
+       "pValue": "<0.001",
+       "paramType": "Hazard Ratio (HR)",
+       "paramValue": "0.86",
+       "ciPctValue": "95",
+       "ciLowerLimit": "0.79",
+       "ciUpperLimit": "0.93"
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Number of Participants Who Experienced An Event for Time to First Occurrence After Randomization of Heart Failure Requiring Hospitalization or an Urgent Heart Failure Clinic Visit",
+     "populationDescription": "All randomized participants.",
+     "paramType": "COUNT_OF_PARTICIPANTS",
+     "unitOfMeasure": "Participants",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Placebo"
+      },
+      {
+       "id": "OG001",
+       "title": "Dulaglutide"
+      }
+     ],
+     "denoms": [
+      {
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "4952"
+        },
+        {
+         "groupId": "OG001",
+         "value": "4949"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "226"
+          },
+          {
+           "groupId": "OG001",
+           "value": "213"
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "analyses": [
+      {
+       "nonInferiorityType": "SUPERIORITY",
+       "pValue": "0.456",
+       "paramType": "Hazard Ratio (HR)",
+       "paramValue": "0.93",
+       "ciPctValue": "95",
+       "ciLowerLimit": "0.77",
+       "ciUpperLimit": "1.12"
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Number of Participants Who Experienced an Event for Time to First Occurrence After Randomization of First Hospitalization for Unstable Angina",
+     "populationDescription": "All randomized participants.",
+     "paramType": "COUNT_OF_PARTICIPANTS",
+     "unitOfMeasure": "Participants",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Placebo"
+      },
+      {
+       "id": "OG001",
+       "title": "Dulaglutide"
+      }
+     ],
+     "denoms": [
+      {
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "4952"
+        },
+        {
+         "groupId": "OG001",
+         "value": "4949"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "77"
+          },
+          {
+           "groupId": "OG001",
+           "value": "88"
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "analyses": [
+      {
+       "nonInferiorityType": "SUPERIORITY",
+       "pValue": "0.413",
+       "paramType": "Hazard Ratio (HR)",
+       "paramValue": "1.14",
+       "ciPctValue": "95",
+       "ciLowerLimit": "0.84",
+       "ciUpperLimit": "1.54"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

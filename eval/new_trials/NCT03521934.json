@@ -1,0 +1,488 @@
+{
+ "protocolSection": {
+  "identificationModule": {
+   "nctId": "NCT03521934"
+  }
+ },
+ "resultsSection": {
+  "outcomeMeasuresModule": {
+   "outcomeMeasures": [
+    {
+     "type": "PRIMARY",
+     "title": "Number of Total Occurrences of Cardiovascular (CV) Death, Hospitalizations for Heart Failure (HHF) and Urgent Visits for Heart Failure (HF)",
+     "populationDescription": "ITT population includes all randomized participants.",
+     "paramType": "NUMBER",
+     "unitOfMeasure": "events per 100-person years",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Sotagliflozin"
+      },
+      {
+       "id": "OG001",
+       "title": "Placebo"
+      }
+     ],
+     "denoms": [
+      {
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "608"
+        },
+        {
+         "groupId": "OG001",
+         "value": "614"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "51"
+          },
+          {
+           "groupId": "OG001",
+           "value": "76.3"
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "analyses": [
+      {
+       "nonInferiorityType": "SUPERIORITY",
+       "pValue": "< 0.001",
+       "paramType": "Hazard Ratio (HR)",
+       "paramValue": "0.67",
+       "ciPctValue": "95",
+       "ciLowerLimit": "0.52",
+       "ciUpperLimit": "0.85"
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Total Number of Occurrences of HHF and Urgent HF Visits",
+     "populationDescription": "ITT population includes all randomized participants.",
+     "paramType": "NUMBER",
+     "unitOfMeasure": "events per 100-person years",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Sotagliflozin"
+      },
+      {
+       "id": "OG001",
+       "title": "Placebo"
+      }
+     ],
+     "denoms": [
+      {
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "608"
+        },
+        {
+         "groupId": "OG001",
+         "value": "614"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "40.4"
+          },
+          {
+           "groupId": "OG001",
+           "value": "63.9"
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "analyses": [
+      {
+       "nonInferiorityType": "SUPERIORITY",
+       "pValue": "< 0.001",
+       "paramType": "Hazard Ratio (HR)",
+       "paramValue": "0.64",
+       "ciPctValue": "95",
+       "ciLowerLimit": "0.49",
+       "ciUpperLimit": "0.83"
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Total Number of Deaths From Cardiovascular Causes",
+     "populationDescription": "ITT population includes all randomized participants.",
+     "paramType": "NUMBER",
+     "unitOfMeasure": "events per 100-person years",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Sotagliflozin"
+      },
+      {
+       "id": "OG001",
+       "title": "Placebo"
+      }
+     ],
+     "denoms": [
+      {
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "608"
+        },
+        {
+         "groupId": "OG001",
+         "value": "614"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "10.6"
+          },
+          {
+           "groupId": "OG001",
+           "value": "12.5"
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "analyses": [
+      {
+       "nonInferiorityType": "SUPERIORITY",
+       "pValue": "= 0.36",
+       "paramType": "Hazard Ratio (HR)",
+       "paramValue": "0.84",
+       "ciPctValue": "95",
+       "ciLowerLimit": "0.58",
+       "ciUpperLimit": "1.22"
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Total Number of Occurrences of CV Death, HHF, Non-fatal Myocardial Infarction and Non-fatal Stroke",
+     "populationDescription": "ITT population includes all randomized participants.",
+     "paramType": "NUMBER",
+     "unitOfMeasure": "events per 100-person years",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Sotagliflozin"
+      },
+      {
+       "id": "OG001",
+       "title": "Placebo"
+      }
+     ],
+     "denoms": [
+      {
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "608"
+        },
+        {
+         "groupId": "OG001",
+         "value": "614"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "51.4"
+          },
+          {
+           "groupId": "OG001",
+           "value": "71.0"
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "analyses": [
+      {
+       "nonInferiorityType": "SUPERIORITY",
+       "paramType": "Hazard Ratio (HR)",
+       "paramValue": "0.72",
+       "ciPctValue": "95",
+       "ciLowerLimit": "0.56",
+       "ciUpperLimit": "0.92"
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Total Number of Occurrences of HHF, Urgent HF Visit, CV Death, and HF While Hospitalized",
+     "populationDescription": "ITT population includes all randomized participants.",
+     "paramType": "NUMBER",
+     "unitOfMeasure": "events per 100-person years",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Sotagliflozin"
+      },
+      {
+       "id": "OG001",
+       "title": "Placebo"
+      }
+     ],
+     "denoms": [
+      {
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "608"
+        },
+        {
+         "groupId": "OG001",
+         "value": "614"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "54.7"
+          },
+          {
+           "groupId": "OG001",
+           "value": "80.6"
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "analyses": [
+      {
+       "nonInferiorityType": "SUPERIORITY",
+       "paramType": "Hazard Ratio (HR)",
+       "paramValue": "0.68",
+       "ciPctValue": "95",
+       "ciLowerLimit": "0.54",
+       "ciUpperLimit": "0.86"
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Total Number of Deaths From Any Cause",
+     "populationDescription": "ITT population includes all randomized participants.",
+     "paramType": "NUMBER",
+     "unitOfMeasure": "events per 100-person years",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Sotagliflozin"
+      },
+      {
+       "id": "OG001",
+       "title": "Placebo"
+      }
+     ],
+     "denoms": [
+      {
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "608"
+        },
+        {
+         "groupId": "OG001",
+         "value": "614"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "13.5"
+          },
+          {
+           "groupId": "OG001",
+           "value": "16.3"
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "analyses": [
+      {
+       "nonInferiorityType": "SUPERIORITY",
+       "paramType": "Hazard Ratio (HR)",
+       "paramValue": "0.82",
+       "ciPctValue": "95",
+       "ciLowerLimit": "0.59",
+       "ciUpperLimit": "1.14"
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Change From Baseline in Kansas City Cardiomyopathy Questionnaire-12 (KCCQ-12) Scores at Month 4",
+     "populationDescription": "ITT population includes all randomized participants.",
+     "paramType": "LEAST_SQUARES_MEAN",
+     "unitOfMeasure": "score on a scale",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Sotagliflozin"
+      },
+      {
+       "id": "OG001",
+       "title": "Placebo"
+      }
+     ],
+     "denoms": [
+      {
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "608"
+        },
+        {
+         "groupId": "OG001",
+         "value": "614"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "17.7"
+          },
+          {
+           "groupId": "OG001",
+           "value": "13.6"
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "analyses": [
+      {
+       "nonInferiorityType": "SUPERIORITY",
+       "paramType": "Hazard Ratio (HR)",
+       "paramValue": "4.1",
+       "ciPctValue": "95",
+       "ciLowerLimit": "1.3",
+       "ciUpperLimit": "7"
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Change From Baseline in Estimated Glomerular Filtration Rate (eGFR)",
+     "populationDescription": "ITT population includes all randomized participants.",
+     "paramType": "LEAST_SQUARES_MEAN",
+     "unitOfMeasure": "mL/min/1.73 m^2",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Sotagliflozin"
+      },
+      {
+       "id": "OG001",
+       "title": "Placebo"
+      }
+     ],
+     "denoms": [
+      {
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "608"
+        },
+        {
+         "groupId": "OG001",
+         "value": "614"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "-0.34"
+          },
+          {
+           "groupId": "OG001",
+           "value": "-0.18"
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "analyses": [
+      {
+       "nonInferiorityType": "SUPERIORITY",
+       "paramType": "Difference in Least Squares Means",
+       "paramValue": "-0.16",
+       "ciPctValue": "95",
+       "ciLowerLimit": "-1.3",
+       "ciUpperLimit": "0.98"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

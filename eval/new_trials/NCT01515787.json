@@ -1,0 +1,412 @@
+{
+ "protocolSection": {
+  "identificationModule": {
+   "nctId": "NCT01515787"
+  }
+ },
+ "resultsSection": {
+  "outcomeMeasuresModule": {
+   "outcomeMeasures": [
+    {
+     "type": "PRIMARY",
+     "title": "Pelvic R0 Resection Rate",
+     "paramType": "COUNT_OF_PARTICIPANTS",
+     "unitOfMeasure": "Participants",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Group 1"
+      },
+      {
+       "id": "OG001",
+       "title": "Group 2"
+      }
+     ],
+     "denoms": [
+      {
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "535"
+        },
+        {
+         "groupId": "OG001",
+         "value": "510"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "529"
+          },
+          {
+           "groupId": "OG001",
+           "value": "495"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "PRIMARY",
+     "title": "DFS",
+     "paramType": "COUNT_OF_PARTICIPANTS",
+     "unitOfMeasure": "Participants",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Group 1"
+      },
+      {
+       "id": "OG001",
+       "title": "Group 2"
+      }
+     ],
+     "denoms": [
+      {
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "585"
+        },
+        {
+         "groupId": "OG001",
+         "value": "543"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "114"
+          },
+          {
+           "groupId": "OG001",
+           "value": "113"
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "analyses": [
+      {
+       "nonInferiorityType": "NON_INFERIORITY",
+       "pValue": "0.005",
+       "paramType": "Hazard Ratio (HR)",
+       "paramValue": "0.92",
+       "ciPctValue": "90.2",
+       "ciLowerLimit": "0.74",
+       "ciUpperLimit": "1.14"
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Pathologic Complete Response",
+     "paramType": "COUNT_OF_PARTICIPANTS",
+     "unitOfMeasure": "Participants",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Group 1"
+      },
+      {
+       "id": "OG001",
+       "title": "Group 2"
+      }
+     ],
+     "denoms": [
+      {
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "535"
+        },
+        {
+         "groupId": "OG001",
+         "value": "510"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "117"
+          },
+          {
+           "groupId": "OG001",
+           "value": "124"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Overall Survival",
+     "paramType": "COUNT_OF_PARTICIPANTS",
+     "unitOfMeasure": "Participants",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Group 1"
+      },
+      {
+       "id": "OG001",
+       "title": "Group 2"
+      }
+     ],
+     "denoms": [
+      {
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "585"
+        },
+        {
+         "groupId": "OG001",
+         "value": "543"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "74"
+          },
+          {
+           "groupId": "OG001",
+           "value": "67"
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "analyses": [
+      {
+       "nonInferiorityType": "SUPERIORITY",
+       "paramType": "Hazard Ratio (HR)",
+       "paramValue": "1.04",
+       "ciPctValue": "95.0",
+       "ciLowerLimit": "0.74",
+       "ciUpperLimit": "1.44"
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Rates of Receiving Pre- or Post-operative 5FUCMT",
+     "paramType": "COUNT_OF_PARTICIPANTS",
+     "unitOfMeasure": "Participants",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Group 1"
+      },
+      {
+       "id": "OG001",
+       "title": "Group 2"
+      }
+     ],
+     "denoms": [
+      {
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "585"
+        },
+        {
+         "groupId": "OG001",
+         "value": "543"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "61"
+          },
+          {
+           "groupId": "OG001",
+           "value": "543"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Local Recurrence (TLR):",
+     "paramType": "COUNT_OF_PARTICIPANTS",
+     "unitOfMeasure": "Participants",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Group 1"
+      },
+      {
+       "id": "OG001",
+       "title": "Group 2"
+      }
+     ],
+     "denoms": [
+      {
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "585"
+        },
+        {
+         "groupId": "OG001",
+         "value": "543"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "9"
+          },
+          {
+           "groupId": "OG001",
+           "value": "7"
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "analyses": [
+      {
+       "nonInferiorityType": "SUPERIORITY",
+       "paramType": "Hazard Ratio (HR)",
+       "paramValue": "1.18",
+       "ciPctValue": "95.0",
+       "ciLowerLimit": "0.44",
+       "ciUpperLimit": "3.16"
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Neoadjuvant Rectal Score",
+     "paramType": "COUNT_OF_PARTICIPANTS",
+     "unitOfMeasure": "Participants",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Group 1"
+      },
+      {
+       "id": "OG001",
+       "title": "Group 2"
+      }
+     ],
+     "denoms": [
+      {
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "535"
+        },
+        {
+         "groupId": "OG001",
+         "value": "510"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "157"
+          },
+          {
+           "groupId": "OG001",
+           "value": "161"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "247"
+          },
+          {
+           "groupId": "OG001",
+           "value": "230"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "130"
+          },
+          {
+           "groupId": "OG001",
+           "value": "114"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

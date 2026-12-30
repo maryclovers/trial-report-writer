@@ -1,9 +1,11 @@
-"""the two writers.
+"""the writers.
 
-GeminiWriter is the real one. TemplateWriter needs no key and writes the same
-plain sentence every time, so the rest of the agent can run and be tested.
+LocalWriter is an open model (Qwen3, 4 billion settings) running on this computer, so it costs
+nothing and no text leaves the machine. GeminiWriter does the same job with a key. TemplateWriter
+writes the same plain sentence every time, so the rest of the agent can run and be tested.
 """
 import os
+import re
 
 from pydantic import BaseModel
 
@@ -83,5 +85,79 @@ class TemplateWriter:
         return Draft(sentences=sentences)
 
 
-def get_writer():
+LOCAL_RULES = """You write the results section of a clinical study report, one outcome at a time, in one or two plain sentences.
+
+You are given facts by name. You never see the numbers. Write the name in curly brackets and the number is filled in later.
+Use every fact you are given once, and always say which group a result belongs to.
+Say only what the notes tell you. No advice, no opinion, no reasons, no figures of your own.
+
+Example 1
+Facts: {o8_a_result} for {arm_a}, {o8_b_result} for {arm_b}, {o8_stats} for the comparison
+Notes: the rate was higher in {arm_a}. The difference was statistically significant.
+Answer: The rate was higher in the {arm_a} group, {o8_a_result}, than in the {arm_b} group, {o8_b_result} ({o8_stats}). The difference was statistically significant.
+
+Example 2
+Facts: {o9_a_result} for {arm_a}, {o9_b_result} for {arm_b}
+Notes: there was no statistical test, so do not compare the groups.
+Answer: The outcome was recorded in {o9_a_result} in the {arm_a} group and {o9_b_result} in the {arm_b} group."""
+
+
+class LocalWriter:
+    """one outcome at a time, because a small model loses its place in a long list."""
+    name = "qwen3-4b, on this computer"
+
+    def __init__(self, llm=None):
+        self.llm, self.last, self.calls = llm or load_local(), {}, 0
+
+    def ask(self, prompt):
+        self.calls += 1
+        reply = self.llm.create_chat_completion(
+            [{"role": "system", "content": LOCAL_RULES}, {"role": "user", "content": prompt + " /no_think"}],
+            temperature=0, max_tokens=260)
+        text = reply["choices"][0]["message"]["content"]
+        return " ".join(re.sub(r"<think>.*?</think>", "", text, flags=re.S).split())
+
+    def write(self, trial, feedback):
+        if not feedback:
+            self.last = {}
+        for o in trial.outcomes:
+            old = self.last.get(o.number)
+            # the reasons come back as lines of text, so find the ones about this outcome
+            mine = [f for f in feedback if (old and f'"{old}"' in f) or f.startswith(f"- outcome {o.number}:")]
+            if old is not None and not mine:
+                continue
+            prompt = describe_one(trial, o)
+            if mine:
+                prompt += "\n\nYour last try was refused. " + "\n".join(mine) + "\nWrite it again and fix that."
+            self.last[o.number] = self.ask(prompt)
+        return Draft(sentences=[Sentence(outcome=n, text=t) for n, t in self.last.items()])
+
+
+def describe_one(trial, o):
+    """everything the model is told about one outcome. the numbers are left out, because the first
+    time I ran it with them in, it typed them out itself in every single sentence."""
+    n = o.number
+    facts = f"{{o{n}_a_result}} for {{arm_a}}, {{o{n}_b_result}} for {{arm_b}}"
+    if o.significant is None:
+        notes = "there was no statistical test, so do not compare the groups."
+    else:
+        facts += f", {{o{n}_stats}} for the comparison"
+        a, b = o.rates["a"], o.rates["b"]
+        side = f"the rate was {'lower' if a < b else 'higher'} in {{arm_a}}." if a != b else "give the two results only."
+        notes = f"{side} The difference was {'' if o.significant else 'not '}statistically significant."
+    # a name like "50% decline in eGFR" gets copied, and then it looks like a number nobody can trace
+    name = "this outcome" if re.search(r"\d", o.name) else o.name
+    return f"Outcome ({'primary' if o.primary else 'secondary'}): {name}\nFacts: {facts}\nNotes: {notes}"
+
+
+def load_local():
+    from huggingface_hub import hf_hub_download
+    from llama_cpp import Llama
+    return Llama(hf_hub_download("Qwen/Qwen3-4B-GGUF", "Qwen3-4B-Q4_K_M.gguf"),
+                 n_ctx=3072, n_threads=os.cpu_count(), seed=1, verbose=False)
+
+
+def get_writer(which=""):
+    if which == "local":
+        return LocalWriter()
     return GeminiWriter() if os.getenv("GEMINI_API_KEY") else TemplateWriter()

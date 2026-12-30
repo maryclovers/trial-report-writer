@@ -1,0 +1,734 @@
+{
+ "protocolSection": {
+  "identificationModule": {
+   "nctId": "NCT01000727",
+   "acronym": "SOLID-TIMI 52"
+  }
+ },
+ "resultsSection": {
+  "outcomeMeasuresModule": {
+   "outcomeMeasures": [
+    {
+     "type": "PRIMARY",
+     "title": "Number of Participants With First Occurrence of Any Event in the Composite of Major Coronary Events During the Time Period for Follow-up (FU) of Cardiovascular (CV) Event",
+     "populationDescription": "All-Randomized intent-to-treat (ITT) Population consisted of all randomized participants.",
+     "paramType": "COUNT_OF_PARTICIPANTS",
+     "unitOfMeasure": "Participants",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Placebo"
+      },
+      {
+       "id": "OG001",
+       "title": "Darapladib 160 mg"
+      }
+     ],
+     "denoms": [
+      {
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "6522"
+        },
+        {
+         "groupId": "OG001",
+         "value": "6504"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "910"
+          },
+          {
+           "groupId": "OG001",
+           "value": "903"
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "analyses": [
+      {
+       "nonInferiorityType": "SUPERIORITY",
+       "pValue": "0.929",
+       "paramType": "Hazard Ratio (HR)",
+       "paramValue": "1.00",
+       "ciPctValue": "95.02",
+       "ciLowerLimit": "0.91",
+       "ciUpperLimit": "1.09"
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Number of Participants With First Occurrence of Any Component of the Composite of Major Adverse Cardiovascular Events (Cardiovascular [CV] Death, Non-fatal MI or Non-fatal Stroke) During the Time Period for Follow-up of CV Events",
+     "populationDescription": "All-Randomized ITT Population",
+     "paramType": "COUNT_OF_PARTICIPANTS",
+     "unitOfMeasure": "Participants",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Placebo"
+      },
+      {
+       "id": "OG001",
+       "title": "Darapladib 160 mg"
+      }
+     ],
+     "denoms": [
+      {
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "6522"
+        },
+        {
+         "groupId": "OG001",
+         "value": "6504"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "838"
+          },
+          {
+           "groupId": "OG001",
+           "value": "824"
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "analyses": [
+      {
+       "nonInferiorityType": "SUPERIORITY",
+       "pValue": "0.777",
+       "paramType": "Hazard Ratio (HR)",
+       "paramValue": "0.99",
+       "ciPctValue": "95.02",
+       "ciLowerLimit": "0.90",
+       "ciUpperLimit": "1.09"
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Number of Participants With Cardiovascular Death During the Time Period for Follow-up of Cardiovascular Events",
+     "populationDescription": "All-Randomized ITT Population",
+     "paramType": "COUNT_OF_PARTICIPANTS",
+     "unitOfMeasure": "Participants",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Darapladib 160 mg"
+      },
+      {
+       "id": "OG001",
+       "title": "Placebo"
+      }
+     ],
+     "denoms": [
+      {
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "6522"
+        },
+        {
+         "groupId": "OG001",
+         "value": "6504"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "268"
+          },
+          {
+           "groupId": "OG001",
+           "value": "243"
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "analyses": [
+      {
+       "nonInferiorityType": "SUPERIORITY",
+       "pValue": "0.274",
+       "paramType": "Hazard Ratio (HR)",
+       "paramValue": "0.91",
+       "ciPctValue": "95",
+       "ciLowerLimit": "0.76",
+       "ciUpperLimit": "1.08"
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Number of Participants With First Occurrence of MI (Fatal/Nonfatal) During the Time Period for Follow-up of Cardiovascular Events",
+     "populationDescription": "All-Randomized ITT Population",
+     "paramType": "COUNT_OF_PARTICIPANTS",
+     "unitOfMeasure": "Participants",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Placebo"
+      },
+      {
+       "id": "OG001",
+       "title": "Darapladib 160 mg"
+      }
+     ],
+     "denoms": [
+      {
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "6522"
+        },
+        {
+         "groupId": "OG001",
+         "value": "6504"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "564"
+          },
+          {
+           "groupId": "OG001",
+           "value": "547"
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "analyses": [
+      {
+       "nonInferiorityType": "SUPERIORITY",
+       "pValue": "0.631",
+       "paramType": "Hazard Ratio (HR)",
+       "paramValue": "0.97",
+       "ciPctValue": "95",
+       "ciLowerLimit": "0.86",
+       "ciUpperLimit": "1.09"
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Number of Participants With First Occurrence of Stroke (Fatal/Non-fatal) During the Time Period for Follow-up of Cardiovascular Events",
+     "populationDescription": "All-Randomized ITT Population",
+     "paramType": "COUNT_OF_PARTICIPANTS",
+     "unitOfMeasure": "Participants",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Placebo"
+      },
+      {
+       "id": "OG001",
+       "title": "Darapladib 160 mg"
+      }
+     ],
+     "denoms": [
+      {
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "6522"
+        },
+        {
+         "groupId": "OG001",
+         "value": "6504"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "130"
+          },
+          {
+           "groupId": "OG001",
+           "value": "145"
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "analyses": [
+      {
+       "nonInferiorityType": "SUPERIORITY",
+       "pValue": "0.354",
+       "paramType": "Hazard Ratio (HR)",
+       "paramValue": "1.12",
+       "ciPctValue": "95",
+       "ciLowerLimit": "0.88",
+       "ciUpperLimit": "1.42"
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Number of Participants With CHD Death During the Time Period for Follow-up of Cardiovascular Events",
+     "populationDescription": "All-Randomized ITT Population",
+     "paramType": "COUNT_OF_PARTICIPANTS",
+     "unitOfMeasure": "Participants",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Placebo"
+      },
+      {
+       "id": "OG001",
+       "title": "Darapladib 160 mg"
+      }
+     ],
+     "denoms": [
+      {
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "6522"
+        },
+        {
+         "groupId": "OG001",
+         "value": "6504"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "241"
+          },
+          {
+           "groupId": "OG001",
+           "value": "211"
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "analyses": [
+      {
+       "nonInferiorityType": "SUPERIORITY",
+       "pValue": "0.161",
+       "paramType": "Hazard Ratio (HR)",
+       "paramValue": "0.88",
+       "ciPctValue": "95",
+       "ciLowerLimit": "0.73",
+       "ciUpperLimit": "1.05"
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Number of Participants With Urgent Coronary Revascularization for Myocardial Ischemia During the Time Period for Follow-up of Cardiovascular Events",
+     "populationDescription": "All-Randomized ITT Population",
+     "paramType": "COUNT_OF_PARTICIPANTS",
+     "unitOfMeasure": "Participants",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Placebo"
+      },
+      {
+       "id": "OG001",
+       "title": "Darapladib 160 mg"
+      }
+     ],
+     "denoms": [
+      {
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "6522"
+        },
+        {
+         "groupId": "OG001",
+         "value": "6504"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "218"
+          },
+          {
+           "groupId": "OG001",
+           "value": "237"
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "analyses": [
+      {
+       "nonInferiorityType": "SUPERIORITY",
+       "pValue": "0.360",
+       "paramType": "Hazard Ratio (HR)",
+       "paramValue": "1.09",
+       "ciPctValue": "95",
+       "ciLowerLimit": "0.91",
+       "ciUpperLimit": "1.31"
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Number of Participants With First Occurrence of Any Event in the Composite of Total Coronary Events (CHD Death, Non-fatal MI, Hospitalization for Unstable Angina, or Any Coronary Revascularization Procedure) During the Time Period for FU of CV Events",
+     "populationDescription": "All-Randomized ITT Population",
+     "paramType": "COUNT_OF_PARTICIPANTS",
+     "unitOfMeasure": "Participants",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Placebo"
+      },
+      {
+       "id": "OG001",
+       "title": "Darapladib 160 mg"
+      }
+     ],
+     "denoms": [
+      {
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "6522"
+        },
+        {
+         "groupId": "OG001",
+         "value": "6504"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "1352"
+          },
+          {
+           "groupId": "OG001",
+           "value": "1290"
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "analyses": [
+      {
+       "nonInferiorityType": "SUPERIORITY",
+       "pValue": "0.202",
+       "paramType": "Hazard Ratio (HR)",
+       "paramValue": "0.95",
+       "ciPctValue": "95",
+       "ciLowerLimit": "0.88",
+       "ciUpperLimit": "1.03"
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Number of Participants With First Occurrence of Any Coronary Revascularization Procedures (Excluding Coronary Revascularization Planned Prior to Randomization, But Performed After Randomization) During the Time Period for Follow-up of Cardiovascular Event",
+     "populationDescription": "All-Randomized ITT Population",
+     "paramType": "COUNT_OF_PARTICIPANTS",
+     "unitOfMeasure": "Participants",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Placebo"
+      },
+      {
+       "id": "OG001",
+       "title": "Darapladib 160 mg"
+      }
+     ],
+     "denoms": [
+      {
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "6522"
+        },
+        {
+         "groupId": "OG001",
+         "value": "6504"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "967"
+          },
+          {
+           "groupId": "OG001",
+           "value": "926"
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "analyses": [
+      {
+       "nonInferiorityType": "SUPERIORITY",
+       "pValue": "0.329",
+       "paramType": "Hazard Ratio (HR)",
+       "paramValue": "0.96",
+       "ciPctValue": "95",
+       "ciLowerLimit": "0.87",
+       "ciUpperLimit": "1.05"
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Number of Participants With First Occurrence of Any Component of the Composite of All-cause Mortality, Non-fatal MI, or Nonfatal Stroke During the Time Period for Follow-up of Cardiovascular Events",
+     "populationDescription": "All-Randomized ITT Population",
+     "paramType": "COUNT_OF_PARTICIPANTS",
+     "unitOfMeasure": "Participants",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Placebo"
+      },
+      {
+       "id": "OG001",
+       "title": "Darapladib 160 mg"
+      }
+     ],
+     "denoms": [
+      {
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "6522"
+        },
+        {
+         "groupId": "OG001",
+         "value": "6504"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "928"
+          },
+          {
+           "groupId": "OG001",
+           "value": "914"
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "analyses": [
+      {
+       "nonInferiorityType": "SUPERIORITY",
+       "pValue": "0.797",
+       "paramType": "Hazard Ratio (HR)",
+       "paramValue": "0.99",
+       "ciPctValue": "95",
+       "ciLowerLimit": "0.90",
+       "ciUpperLimit": "1.08"
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Number of Participants With First Occurrence of Any Event in the Composite of CHD Death and Non-fatal MI During the Time Period for Follow-up of Cardiovascular Events",
+     "populationDescription": "All-Randomized ITT Population",
+     "paramType": "COUNT_OF_PARTICIPANTS",
+     "unitOfMeasure": "Participants",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Placebo"
+      },
+      {
+       "id": "OG001",
+       "title": "Darapladib 160 mg"
+      }
+     ],
+     "denoms": [
+      {
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "6522"
+        },
+        {
+         "groupId": "OG001",
+         "value": "6504"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "725"
+          },
+          {
+           "groupId": "OG001",
+           "value": "701"
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "analyses": [
+      {
+       "nonInferiorityType": "SUPERIORITY",
+       "pValue": "0.546",
+       "paramType": "Hazard Ratio (HR)",
+       "paramValue": "0.97",
+       "ciPctValue": "95",
+       "ciLowerLimit": "0.87",
+       "ciUpperLimit": "1.07"
+      }
+     ]
+    },
+    {
+     "type": "SECONDARY",
+     "title": "Number of Participants With All-cause Mortality During the Time Period for Vital Status",
+     "populationDescription": "All-Randomized ITT Population",
+     "paramType": "COUNT_OF_PARTICIPANTS",
+     "unitOfMeasure": "Participants",
+     "groups": [
+      {
+       "id": "OG000",
+       "title": "Placebo"
+      },
+      {
+       "id": "OG001",
+       "title": "Darapladib 160 mg"
+      }
+     ],
+     "denoms": [
+      {
+       "counts": [
+        {
+         "groupId": "OG000",
+         "value": "6522"
+        },
+        {
+         "groupId": "OG001",
+         "value": "6504"
+        }
+       ]
+      }
+     ],
+     "classes": [
+      {
+       "categories": [
+        {
+         "measurements": [
+          {
+           "groupId": "OG000",
+           "value": "403"
+          },
+          {
+           "groupId": "OG001",
+           "value": "376"
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "analyses": [
+      {
+       "nonInferiorityType": "SUPERIORITY",
+       "pValue": "0.362",
+       "paramType": "Hazard Ratio (HR)",
+       "paramValue": "0.94",
+       "ciPctValue": "95",
+       "ciLowerLimit": "0.81",
+       "ciUpperLimit": "1.08"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}
