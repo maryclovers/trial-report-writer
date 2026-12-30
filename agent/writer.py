@@ -143,7 +143,7 @@ def describe_one(trial, o):
     else:
         facts += f", {{o{n}_stats}} for the comparison"
         a, b = o.rates["a"], o.rates["b"]
-        side = f"the rate was {'lower' if a < b else 'higher'} in {{arm_a}}." if a != b else "give the two results only."
+        side = f"the rate was {'lower' if a < b else 'higher'} in {{arm_a}}." if a != b else f"give the two results and {{o{n}_stats}}, and do not call them the same."
         notes = f"{side} The difference was {'' if o.significant else 'not '}statistically significant."
     # a name like "50% decline in eGFR" gets copied, and then it looks like a number nobody can trace
     name = "this outcome" if re.search(r"\d", o.name) else o.name
