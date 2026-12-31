@@ -6,7 +6,7 @@ When a clinical trial finishes, somebody writes a report on it, and the results 
 
 So I built something that writes the first draft of that section from the public record on ClinicalTrials.gov. The AI writes the sentences and never sees a single number. The code puts the numbers in afterwards, straight from the record, and you can tap any of them to see the exact line it came from. A person reads it and signs it, and nothing counts until they do.
 
-**[Read one it wrote](examples/NCT01206062.html)** (download it and open it)
+**[Read one it wrote](https://maryclovers.github.io/trial-report/)** and tap a number
 
 ## The first time I ran the AI, it got 0 out of 5
 
